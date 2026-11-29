@@ -71,6 +71,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [BitMidi](https://bitmidi.com): Listen to your favorite MIDI files.
 * [Clipabay](https://clipabay.com/): Video, audio, music and photo editor that runs in the browser. No uploads, no sign-up, no watermark.
 * [Foldergram](https://github.com/foldergram/foldergram): Local-only photo and video gallery for folders, with an Instagram-inspired browsing pattern.
+* [Frettle](https://frettle.gruvw.com): Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.
 * [guitar-tuner](https://aerotwist.com/blog/guitar-tuner/): Aerotwist Guitar Tuner
 * [Joybox](https://joybox.rosano.ca): A pinboard for audiovisual media.
 * [Lofimusic.app](https://lofimusic.app/): Online radio Radio
