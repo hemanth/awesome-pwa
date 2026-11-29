@@ -120,6 +120,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 
 * [Aster Mail](https://app.astermail.org/): End-to-end encrypted email with PGP, aliases and custom domains.
 * [Bloom Pro](https://bloompro.de/): Bloom Pro – Your Grow Journal - Keep track of your grows
+* [Buy or Bye](https://buyorbye.minhvo.site/en/): Community voting on whether to buy, watch, play, eat or go, in four languages; installable, with offline access to pages you've opened.
 * [Chitchatter](https://chitchatter.im/): Secure peer-to-peer chat that is serverless, decentralized, and ephemeral
 * [Datememe](https://www.datememe.com): Online dating.
 * [emberclear](https://emberclear.io): Encrypted Chat. No History. No Logs.
