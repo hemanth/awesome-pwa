@@ -557,6 +557,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [`Olivez Favicon & PWA Icon Generator`](https://olivez.in/tool/favicon-asset-pack-generator) : Hosted tool that generates favicon.ico, PNG favicons, Apple touch icons, regular and maskable PWA icons, a web manifest, HTML links, and a downloadable asset pack locally.
 * [`PWA Asset Generator`](https://github.com/elegantapp/pwa-asset-generator): Automates PWA asset generation and image declaration. Automatically generates icon and splash screen images, favicons and mstile images.
 * [`PWAify`](https://github.com/vladikoff/PWAify): CLI tool to convert your PWA into a cross-platform desktop app.
+* [`RadarMakers Favicon Package Builder`](https://radarmakers.com/tools/favicon-package-builder): Free web tool that generates favicon.ico, PNG and Apple touch icons plus a web manifest from one logo, with previews of small sizes and a ZIP download.
 
 ### Service Worker Libraries
 
