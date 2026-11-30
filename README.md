@@ -94,6 +94,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Business and Finance
 
 * [Peanut Split](https://peanutsplit.com): Split group expenses with a link, no accounts. Works offline, installs to the home screen. Open source (AGPL).
+* [BioWallet](https://biowallet.metaspace.bio/app/): Open-source (AGPL-3.0), non-custodial Ethereum wallet; the vault key is derived on-device from a face scan. Installable, no account, no analytics.
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
 * [Freelancer](https://m.freelancer.com/messages): Hire the best freelancers for any job, online.
