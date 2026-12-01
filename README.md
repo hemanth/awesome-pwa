@@ -346,6 +346,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [PDFCraft](https://pdf-craft-vert.vercel.app/) - 100% in-browser WebAssembly PDF studio with offline support, electronic signatures, compression, redaction, and zero cloud uploads.
 * [PDFGem](https://pdfgem.io/): Free browser-based PDF tools — merge, split, compress, OCR, sign, convert. All processing runs client-side via WebAssembly; works offline after initial load. 16 languages.
 * [PDFHANA](https://pdfhana.com/): Korean PDF & file toolkit with 64 tools incl. HWP ↔ PDF, resident-number masking and image compression. Installable, works offline, files stay on the device.
+* [PdfWord](https://pdfwordtools.pages.dev): 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 * [Pocket Devices](https://pocket-devices.com/): Pocket-sized tools for seamless functionality on the go.
 * [Pomotimer](https://pomotimer.com/): Pomodoro Technique Timer
 * [PPResume](https://ppresume.com/): A LaTeX Based Resume Builder
