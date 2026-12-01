@@ -90,6 +90,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [72FM](https://72fm.com): Live radio player for 30,000+ stations from 200+ countries, built on the open Radio Browser directory. Installable, no account needed.
 * [SolveMyMedia](https://solvemymedia.com): 100% private, client-side video & audio processing suite (compress, convert, trim, transcribe) powered by WebAssembly.
 * [Open Guitar Chords](https://openguitarchords.com/tools): Browser-based guitar practice suite with a tuner, metronome, chord identifier, scale finder, and fretboard trainer.
+* [WaveTinker](https://wavetinker.com/): Browser audio studio with 39 tools (slowed + reverb, bass boost, 8D, trim, convert, BPM and key finder); exports MP3 or WAV, files are not uploaded. Installable.
 
 ### Business and Finance
 
