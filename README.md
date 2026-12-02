@@ -140,6 +140,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Development and Design
 
 * [3D House Editor](https://3dhouseplanner.com/app2.php): Free 3D floor planner
+* [500Toolbox](https://www.500toolbox.com/): 500+ free tools that run entirely in your browser: PDF, image, converter, calculator and developer utilities.
 * [ampproject](https://www.ampproject.org): Web component framework.
 * [ArtboardLab](https://artboardlab.com): Free in-browser tools for designers — image compressor and Adobe Illustrator .ai viewer/converter (SVG, PNG, PDF); files are never uploaded.
 * [Bento-starter](https://bento-starter.firebaseapp.com): Open-Source Full-Stack solution for fast PWA development
