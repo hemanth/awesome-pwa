@@ -593,6 +593,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [`pure-web`](https://www.npmjs.com/package/pure-web): Web component for enhancing PWA capabilities — install prompts, offline indicators, and update notifications.
 * [`PWA Stack Checker`](https://pwastack.com/check): Free PWA checker for any URL, an alternative to the Lighthouse PWA audit removed in v12. Tests install, iPhone Home Screen, web push (including iPhone), offline support and app store readiness. No sign-up.
 * [`searchVIU Service Worker Test`](https://www.searchviu.com/en/service-worker-test/): Free test that finds a site's service worker registration, reads scope, caching and offline page, and shows what a crawler gets on the first visit without a service worker.
+* [`strata-storage`](https://github.com/aoneahsan/strata-storage): One get/set/remove/query/subscribe API over localStorage, sessionStorage, IndexedDB, cookies and the Cache API, with TTL, encryption and cross-tab sync as options, and native storage on iOS and Android through Capacitor.
 
 ## Kits
 
