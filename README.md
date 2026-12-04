@@ -115,6 +115,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [WalletLens](https://walletlens.live) — Net worth tracker PWA — crypto, stocks, gold, fiat, cash. Installable, works offline, no account required.
 * [DeclaRenta](https://declarenta.com/): Turns reports from foreign brokers such as Interactive Brokers and Degiro into the figures for Spanish tax forms (Modelo 100, 720, 721), calculated in the browser with no account; installable and open source.
 * [Fluid](https://fluidwallet.dpdns.org): Open-source, non-custodial crypto wallet for 61 chains. Seed-phrase only, no KYC.
+* [TallyCrisp](https://tallycrisp.com): Offline-first multi-ledger bookkeeping PWA with IndexedDB storage, bank CSV import, live-formula Excel exports, and optional OAuth 2.1 MCP voice logging; installable, no sign-up required for 15-day trial.
 
 ### Communication and Social
 
