@@ -123,6 +123,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Chitchatter](https://chitchatter.im/): Secure peer-to-peer chat that is serverless, decentralized, and ephemeral
 * [Datememe](https://www.datememe.com): Online dating.
 * [emberclear](https://emberclear.io): Encrypted Chat. No History. No Logs.
+* [flashbit](https://flashbit.mingstrader.workers.dev/): Bilingual forum for finding similar thoughts, with a private offline notebook.
 * [ghChat](https://github.com/aermin/ghChat): Chat application for GitHub.
 * [Google Duo](https://duo.google.com/): Video Calling.
 * [LivePoll](https://freelivepoll.com/): Free live polls. People join by QR code, vote from their phones, and the results update on screen.
