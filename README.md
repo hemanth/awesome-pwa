@@ -60,6 +60,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [AppPouch](https://www.apppouch.com) - A multilingual PWA directory to discover, bookmark, and organize the best web apps and online tools, available in 9 languages and installable on any device.
 * [pwa.directory](https://pwa.directory)
 * [webapps.directory](https://webapps.directory)
+* [PWAStore](https://pwastore.io) - Directory of verified PWAs checked for installability, manifest quality, and CrUX performance.
 
 ## Apps
 
