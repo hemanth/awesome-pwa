@@ -176,6 +176,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Education and Reading
 
 * [AIQ](https://aiq.ph): Free PWA teaching AI literacy to kids ages 5-18, adapting its UI, gamification, and content depth across four age modes (Explorer, Builder, Hacker, Architect). No ads, no account required; curriculum is open-source (CC BY 4.0).
+* [Al-Maktaba Al-Muyassara](https://almaktaba-almuyassara.github.io/library/): Free Arabic library PWA: the Quran in several narrations, religious books, recitations and audio in one app. No ads, no account, no in-app purchases.
 * [Booksie](https://www.booksie.org/): An open catalog of free picture storybooks for children instantly available for reading.
 * [EPUB Player](https://epubplayer.com): A fully-featured audiobook player with Audible/Spotify-like UX, powered by local TTS models. Turn your EPUBs into audiobooks entirely in-browser.
 * [Shiori](https://shiori-v1.vercel.app): Open-source AI study companion — SRS flashcards, GPA predictor, Gemini AI study plans, AI quiz generator, habit tracker. Installable PWA, works offline. Google Classroom sync. [GitHub](https://github.com/kaorii-ako/Shiori-v1)
