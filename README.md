@@ -246,6 +246,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Play Color Guesser](https://playcolorguesser.com/): Pick the exact colour of a logo, flag, Pokémon or football crest from memory in 20 seconds, with a daily challenge and duels by link.
 * [OUTATIME 88](https://mutaafaziz.com/outatime/): Neon time-travel arcade racer where hitting 88 mph jumps the race to another era, with live races with friends by link and offline play after one visit.
 * [Together](https://together.game/): Question game for deeper conversations: everyone answers the same question in private, then all answers are revealed at once. Free, playable without an account.
+* [Dehemoon](https://dehemoon.org): Real-time 2.5D medieval strategy MMO with 5,000+ active players, 70+ units, and zero download across 20 languages.
 
 ### Health and Lifestyle
 
