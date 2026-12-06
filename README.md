@@ -293,6 +293,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 
 * [Brutalist Hacker News](https://brutalisthackernews.com): A Hacker News reader inspired by Brutalist Web design, Cyberpunk, retro computing, Y2K Aesthetics
 * [ComputerBase](https://www.computerbase.de/): German IT news site.
+ - [六合会](https://53538.cc/) - Macau & Hong Kong Mark Six draw results, history and statistics.
 * [Qi Reader](https://www.qireader.com/): A modern web RSS reader.
 
 ### Shopping and Travel
