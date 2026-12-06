@@ -194,6 +194,9 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Whiteboard](https://whiteboard.marcopontili.com): Sketch with Excalidraw, add LaTeX math and Markdown notes, save a PDF. Works offline; boards stay in the browser.
 * [AshuTeacher](https://ashuteacher.vercel.app): Open-source AI voice blackboard, 195-country syllabus explorer, exam paper solver, and 3D spaced-repetition flashcards in 100+ languages. Installable PWA + Android TWA. [GitHub](https://github.com/sanzaya-p/ashuteacher)
 * [Stackapella](https://app.stackapella.com/): Learn to sing harmony one part at a time, then record each part over the others to stack a whole a cappella arrangement. Installable, open source. [GitHub](https://github.com/Stackapella/stackapella)
+* [Codebusters Speed Guide](https://liybrary.github.io/codebusters-speedpractise/): Science Olympiad Codebusters practice with 3,000+ real tournament ciphers, timers and Morse/Baconian flashcards. Free, no ads, no account, works offline.
+* [Geography Bee Practice](https://liybrary.github.io/geography_bee/): Capitals, flags, US states, rivers and landmarks quizzes with a timed bee round. Free, no ads, no account, works offline.
+* [Sound Garden](https://liybrary.github.io/sound_garden/): Phonics games for early readers (blends, digraphs, vowel teams) with sounds read aloud. Free, no ads, no account, works offline.
 
 ### Games and Entertainment
 
