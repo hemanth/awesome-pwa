@@ -320,6 +320,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Anonynote](https://anonynote.org): Note-taking app.
 * [Anyfeat](https://anyfeat.com/): Free online tools for PDFs, images, video, audio, text and developer tasks. Everything runs client-side via WebAssembly and Web Workers, files are never uploaded, and it works offline once installed. Closed-source, free to use.
 * [Bangle.io](https://app.bangle.io): Local-first Markdown note-taking PWA with WYSIWYG editing and no account required.
+* [BlindVault](https://blindvault.allisson.dev): Local-first, end-to-end encrypted vault for passwords, 2FA codes, passkeys and files. No account, no server, works offline, and devices sync peer to peer. [GitHub](https://github.com/allisson/blindvault)
 * [BulkPicTools](https://bulkpictools.com): Privacy-first, browser-side bulk image optimizer and editor.
 * [Calculator](https://calculator-app-tau.vercel.app/): A calculator app with theme switcher
 * [Calculora](https://calculora.net): 259+ free online calculators as a progressive web app with 21-language support, dark mode, offline capability, and no sign-up required.
