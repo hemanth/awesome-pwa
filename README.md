@@ -347,6 +347,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [PDFGem](https://pdfgem.io/): Free browser-based PDF tools — merge, split, compress, OCR, sign, convert. All processing runs client-side via WebAssembly; works offline after initial load. 16 languages.
 * [PDFHANA](https://pdfhana.com/): Korean PDF & file toolkit with 64 tools incl. HWP ↔ PDF, resident-number masking and image compression. Installable, works offline, files stay on the device.
 * [Pocket Devices](https://pocket-devices.com/): Pocket-sized tools for seamless functionality on the go.
+* [Pocket Tools](https://pockettools.in/apps/everyday/): 63 free tools for PDFs, photos, everyday maths and developers in two installable PWAs. Files are processed on the device and never uploaded, and it works offline. ([Source Code](https://github.com/infasmuhammed/Pocket-Tools))
 * [Pomotimer](https://pomotimer.com/): Pomodoro Technique Timer
 * [PPResume](https://ppresume.com/): A LaTeX Based Resume Builder
 * [QR Code Crafter](https://qrcodecrafter.com/): Privacy-conscious QR generator with an offline mode for URL, text, Wi-Fi, email, phone, and SMS codes plus SVG and PNG export after the first visit.
