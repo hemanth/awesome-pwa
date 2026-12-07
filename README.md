@@ -94,6 +94,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Business and Finance
 
 * [Peanut Split](https://peanutsplit.com): Split group expenses with a link, no accounts. Works offline, installs to the home screen. Open source (AGPL).
+* [Abacvia](https://abacvia.com): 31 free personal finance calculators with visible formulas, editable Excel/Sheets templates, and a local-first expense tracker; installable, works offline, no sign-up.
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
 * [Freelancer](https://m.freelancer.com/messages): Hire the best freelancers for any job, online.
