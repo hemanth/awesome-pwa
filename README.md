@@ -356,6 +356,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [RedactPal](https://redactpal.com): Redact screenshots, PDFs and text offline; detects emails, card numbers and API keys and covers them with solid boxes.
 * [Remember](https://paulhoughton.github.io/remember/): Location-based reminders.
 * [Resume Nation](https://resume-nation.github.io): Resume creator.
+* [SafeOS Guardian](https://safeos.sh/): Turns an old phone, tablet or laptop into motion and sound alerts in the browser; installs as a PWA, and its motion and sound alerts work offline once a visit has saved it. Open source (MIT).
 * [SafeUnfollow](https://safeunfollow.app): See who unfollowed you on Instagram from Meta's official data export — no login and no upload; the ZIP is parsed in the browser and stored in IndexedDB. Open-source (MIT), 10 languages; free, with an optional one-time paid export of the results.
 * [Slay PDF](https://slaypdf.com/): Free local PDF editor for splitting, merging, signing, resizing, posterising and editing PDFs in the browser.
 * [Stayput](https://stayput.dev/): Free, open-source (MIT) image, PDF, audio and video tools that run in the browser, so files are not uploaded. No account. Installable, and works offline after one visit (AI-model tools need one online run first).
