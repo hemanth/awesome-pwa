@@ -547,6 +547,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Generators and CLIs
 
 * [`APPLORE App Icon Generator`](https://applore.app/app-icon-generator): Free, no-signup web tool that turns one 1024 px image into a ZIP with favicon.ico, Apple touch icon, 192/512 px manifest icons and a web manifest, plus iOS and Android icon sets. Quick export runs in the browser.
+* [`assetlinks.json Generator`](https://freehtmltoapk.com/tools/assetlinks-json-generator): Free, no-signup web tool that writes the Digital Asset Links file a Trusted Web Activity needs to open a PWA on Android without the browser bar, and normalises SHA-256 certificate fingerprints. Runs in the browser.
 * [`DSW`](https://github.com/naschq/dsw): Generate your Service Worker dynamically, webmanifest, rules for requests, redirects, etc.
 * [`FaviconDL`](https://favicondl.com/tools.html): Free web tool that turns an image into favicon and PWA icon sizes (16/32/180/192/512) plus a multi-size .ico, and can fetch the icons an existing site already serves.
 * [`fetch-manifest-json`](https://github.com/hemanth/fetch-manifest-json): Fetch the `mainfest.json` from an URL.
