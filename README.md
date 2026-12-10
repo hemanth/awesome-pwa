@@ -231,6 +231,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Solitaire](https://internetsolitaire.com/): Play solitaire games in this lightweight PWA. Online or Offline.
 * [Soodoku](https://soodoku.com/): Advanced sudoku game, works online & offline, without ads and distractions.
 * [Stillgrid](https://stillgrid.app): Sudoku with variants (X, jigsaw, killer) at 6×6–16×16, technique-graded difficulty, works offline.
+* [Tenpai.gg](https://tenpai.gg/): Play riichi mahjong online in your browser or install it as a web app. Try a free daily discard puzzle drawn from a real match and solved by the game engine, with no account required.
 * [Trick or Take](https://trickortake.com/): Multiplayer Halloween candy heist PWA with live voice chat.
 * [Virus Wars](https://nenadalm.github.io/virus-wars/): Virus Wars game with local multiplayer (no single player).
 * [Yahtzee](https://zpix1.github.io/yahtzee/): Dice generator.
