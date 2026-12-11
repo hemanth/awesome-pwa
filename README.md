@@ -143,6 +143,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [ampproject](https://www.ampproject.org): Web component framework.
 * [ArtboardLab](https://artboardlab.com): Free in-browser tools for designers — image compressor and Adobe Illustrator .ai viewer/converter (SVG, PNG, PDF); files are never uploaded.
 * [Bento-starter](https://bento-starter.firebaseapp.com): Open-Source Full-Stack solution for fast PWA development
+* [Blinkql](https://blinkql.karthik.nz): Query CSV, Excel, Parquet and SQLite files with SQL offline; files stay on the device.
 * [bundle](https://bundle.js.org/): A quick and easy way to bundle, minify, and compress (gzip and brotli) your ts, js, jsx and npm projects all online, with the resulting file size.
 * [Christmas Card Creation](https://buckthem.com/christmascards/): Make a Christmas card from your photos in the browser — 150 frames, filters, collages and greetings; free standard download.
 * [ColorBeta](https://colorbeta.com): Advanced CSS Gradient Generator
