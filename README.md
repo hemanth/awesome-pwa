@@ -293,6 +293,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 
 * [Brutalist Hacker News](https://brutalisthackernews.com): A Hacker News reader inspired by Brutalist Web design, Cyberpunk, retro computing, Y2K Aesthetics
 * [ComputerBase](https://www.computerbase.de/): German IT news site.
+* [CurrentWeather](https://currentweather.org): Weather now, hourly and 10-day forecasts from MET Norway, and 1991–2020 climate averages for about 40,000 places. No account, installable.
 * [Qi Reader](https://www.qireader.com/): A modern web RSS reader.
 
 ### Shopping and Travel
