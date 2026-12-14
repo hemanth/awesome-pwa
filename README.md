@@ -267,6 +267,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Kinetic Life OS](https://daoyi2026.github.io/kinetic-life-os/): Bilingual, local-first personal workbench PWA for projects, daily tasks, health, fitness, calendar review, and ideas — no account or cloud sync; data stays in the browser with JSON backup.
 * [Forge](https://pwa-workout-tracker-2ymf.vercel.app/) - A lightweight PWA for logging workouts with offline-first architecture and cross-device sync.
 * [Longevity World Cup](https://longevityworldcup.com/): Open-source longevity sport platform with biological-age calculators, athlete profiles, and public leaderboards.
+* [Moje Rute](https://moje-rute-app.github.io/moje-rute/): Free open-source PWA GPS route map & local GPX heatmap for cycling and hiking with 3D terrain cube & flyover, ClimbPro climb grading, offline support and optional Google Drive or self-hosted sync.
 * [nobro.app](https://nobro.app/): Minimalist offline-first workout program tracker. No accounts, editable JSON program, 11 locales.
 * [OpenHabitTracker](https://pwa.openhabittracker.net): Take notes, plan tasks, track habits. Free, open source, works offline, no account, all data stays on your device.
 * [Progressive](https://schroedingberg.github.io/progressive/): Local-first hypertrophy training tracker, fully offline and event-sourced.
