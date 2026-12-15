@@ -126,6 +126,8 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [ghChat](https://github.com/aermin/ghChat): Chat application for GitHub.
 * [Google Duo](https://duo.google.com/): Video Calling.
 * [LivePoll](https://freelivepoll.com/): Free live polls. People join by QR code, vote from their phones, and the results update on screen.
+* [Lokha Connect](https://lokhaconnect.com/): Free messaging with group chats, stories, short videos and GIFs. Sign up with an email, no phone number needed.
+* [Lokha Hub](https://lokhahub.com/): Free social network built around topic hubs, goals and missions, news and community reviews.
 * [Medium](https://medium.com/): Writing space.
 * [Messages for web (by google)](https://messages.google.com/web/): 400
 * [Neuro-Kindred](https://neuro-kindred.com): Free dating and friendship web app for neurodivergent adults — calm and swipe-free, with an AI bio helper, interest "pebbles" instead of likes, games, and watch-together rooms.
