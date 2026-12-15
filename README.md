@@ -591,6 +591,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [`HNPWA`](https://github.com/tastejs/hacker-news-pwas): Hacker News readers as Progressive Web Apps. A spiritual successor to TodoMVC.
 * [`pwa-badge`](https://github.com/ali-master/pwa-badge): Badging for PWA app icons, Like Native Apps
 * [`pure-web`](https://www.npmjs.com/package/pure-web): Web component for enhancing PWA capabilities — install prompts, offline indicators, and update notifications.
+* [`PWA Guide`](https://github.com/wlkr-si/pwa): An install button that opens the browser’s native prompt when available, with illustrated steps, selectable menu layouts and optional playback on iOS and other browsers.
 * [`PWA Stack Checker`](https://pwastack.com/check): Free PWA checker for any URL, an alternative to the Lighthouse PWA audit removed in v12. Tests install, iPhone Home Screen, web push (including iPhone), offline support and app store readiness. No sign-up.
 * [`searchVIU Service Worker Test`](https://www.searchviu.com/en/service-worker-test/): Free test that finds a site's service worker registration, reads scope, caching and offline page, and shows what a crawler gets on the first visit without a service worker.
 
