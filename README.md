@@ -249,6 +249,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 
 ### Health and Lifestyle
 
+* [Emotional Intelligence Developer](https://emotionalintelligencedeveloper.com/wellbeing-and-self-help-tools/) : Free collection of 27 interconnected wellbeing and self-reflection tools covering emotional intelligence, personal growth, identity and everyday challenges. Accessible on desktop and mobile, with no paywalls.
 * [Aerko_](https://aerko.app): Offline-first, brutalist fitness & nutrition PWA with local AI biomechanics (MediaPipe) and AES-256 encryption.
 * [Alergia España](https://alergia.ai): Today's pollen count by species, air quality and UV for 57 Spanish cities, from the official aerobiology networks. Free, no account, no ads, open data (CSV + API, CC BY 4.0).
 * [Archery Note](https://eita115115.github.io/archery-note/): Privacy-first archery practice notebook PWA — scoring, sight marks, equipment, and on-device AI form tracking. No account, no ads, works offline.
