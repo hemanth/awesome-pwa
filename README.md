@@ -288,6 +288,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [KJV](https://mydigitallavender.com/kjv): Read the King James Bible with the Berean Standard alongside, and memorize scripture with spaced review that works offline. No account.
 * [Fare](https://mydigitallavender.com/Fare): Log meals with a built-in food lookup and see calories, protein and fiber for the day, even offline. No account.
 * [MeetAndPlay](https://app.meetandplay.mx): Installable web app to find padel, tennis and pickleball courts and players in Mexico, available in 60 locales.
+* [Wholesome Girlies](https://wholesomegirlies.xyz): Health app and community for Nigerian women through relationships, fertility, pregnancy and postpartum, with calculators, trackers, checklists and sourced guides. Installable, many tools work offline, and they need no payment or sign-up.
 
 ### News and Information
 
