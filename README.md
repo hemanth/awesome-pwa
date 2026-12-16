@@ -304,6 +304,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Housing Go](http://www.housing.com): Real estate in India.
 * [Rolling Style](https://rollingstyle.org/): Second-hand fashion marketplace for Israel (Hebrew). Free listings, no commission; buyers contact sellers directly on WhatsApp.
 * [StoryRoute](https://storyroute.netlify.app): AI-powered GPS audio tour guide that generates real-time spoken narratives about places around you.
+* [TrainPicker](https://app.trainpicker.quobit.es): Alerts when a seat frees up on a sold-out Renfe or Ouigo train in Spain.
 * [trivago](https://www.trivago.com/): Hotel prices.
 * [Uber Web](https://m.uber.com): Ridesharing app.
 * [Versus](https://versus.com/en): Consumer electronics shopping.
