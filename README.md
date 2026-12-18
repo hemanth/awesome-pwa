@@ -90,6 +90,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [72FM](https://72fm.com): Live radio player for 30,000+ stations from 200+ countries, built on the open Radio Browser directory. Installable, no account needed.
 * [SolveMyMedia](https://solvemymedia.com): 100% private, client-side video & audio processing suite (compress, convert, trim, transcribe) powered by WebAssembly.
 * [Open Guitar Chords](https://openguitarchords.com/tools): Browser-based guitar practice suite with a tuner, metronome, chord identifier, scale finder, and fretboard trainer.
+* [TranscribeFile](https://transcribefile.com/): Free audio and video transcription with OpenAI's Whisper running on-device in the browser; exports TXT, Word, SRT and VTT, installable and works offline after the first model download.
 
 ### Business and Finance
 
