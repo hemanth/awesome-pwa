@@ -399,6 +399,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [goodbye.bg](https://goodbye.bg/): Remove image backgrounds in the browser; the model runs on the device and keeps working offline. Free, no account, open source.
 * [Picproved](https://picproved.com/): Passport, visa and ID photos checked against each country's official rules. Face checks run on the device with MediaPipe, so photos are never uploaded. Works offline, 20 languages.
 * [FormatBay](https://formatbay.com): Private file tools that work offline: convert HEIC, compress images and video, edit and sign PDFs. Files are processed on the device.
+* [YuzuKit](https://yuzukit.com/): Free browser tools for PDF, image and Korean HWPX files (merge, split, compress, redact, OCR, convert, view) that run in the page instead of on a server. No account, no upload, 11 languages. Closed-source, free, ad-supported.
 
 ### Miscellaneous
 
