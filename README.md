@@ -102,6 +102,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Kinjar](https://app.kinjar.app/): Shared household budget for couples and families: envelopes as a % of income, one ledger for both partners, receipts and bank statements read by AI.
 * [MoneyTracker](https://moneytracker.cc/): Personal finances tracking web app.
 * [MTGStocks](https://www.mtgstocks.com/news): Magic the Gathering price tracker.
+* [AuraInvoice](https://aurainvoice.com): Cloud invoicing, auto-stock inventory deduction, AI receipt OCR, time tracking, and real-time P&L reporting.
 * [obrotomierz](https://app.obrotomierz.pl/): Tracks Polish bank promotions, deposits and savings accounts with their conditions and deadlines (in Polish); installable.
 * [pix2qr](https://pix2qr.xyz/): Generate, read, and re-render Brazilian PIX payment codes locally in the browser; installable and works offline.
 * [Rydeen](https://rydeen.app/): Task management app for individuals.
