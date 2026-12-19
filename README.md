@@ -341,6 +341,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Notella](https://github.com/siddharthkp/notella): No fluff notes app.
 * [Nyxiontech PDF Tools](https://tools.nyxiontech.com): Free, open-source PDF and image toolkit with 25 tools including merge, split, redact, sign, form filling, OCR and background removal. Static site, no backend, all processing client-side via WebAssembly. Installable with an OS share target, so a file shared from another app is handed to the page in memory and dropped within a minute. AGPL-3.0, English and Polish.
 * [OmniConvert](https://tools.sagasu.art): Free, open-source file and unit converter — 94 formats, 345 units, 100% client-side with WebAssembly.
+* [OpenSCQ30 Web](https://shunichi19990314-oss.github.io/openscq30-web/): Configure your earbuds (EQ, ANC, tap controls, multipoint) entirely from the browser via Web Serial over Bluetooth RFCOMM. No install, no backend. ([Source Code](https://github.com/shunichi19990314-oss/openscq30-web))
 * [Passky](https://vault.passky.org/): Free and open-source Password Manager
 * [PasteePad](https://pasteepad.com/): Free and simple notepad app
 * [PDFCraft](https://pdf-craft-vert.vercel.app/) - 100% in-browser WebAssembly PDF studio with offline support, electronic signatures, compression, redaction, and zero cloud uploads.
