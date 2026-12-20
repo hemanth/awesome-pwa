@@ -363,6 +363,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Tablesmit](https://tablesmit.com): A minimalist table builder for analytical writing with full control over headers, formatting, and export to PDF, Excel, CSV, LaTeX, Markdown, and PNG. Works offline as a PWA.
 * [Tool Kumar](https://tools.vikasmaur.com/): Free browser-based JSON viewer, formatter, converter, and JSON-to-types generator that works offline.
 * [TaleForge](https://www.tale-forge.com/): Creative writing PWA with book, manga, and screenplay editors. Works offline with service worker caching.
+* [Taskmura](https://taskmura.com/?s=104): To-do list and habit tracker where finishing real tasks builds a medieval island village. Priority and difficulty on every task, subtasks, tags, daily rituals; gold and XP pay for buildings that produce resources. Plays as a guest with no email, installable, 5 languages. Free, no ads, no trackers.
 * [ThreadPage](https://thread.page/): Installable notes app with one thread per project. Works offline without an account; notes stay in your browser.
 * [ThreeFour](https://threefour.app): Run multi-step procedures one step at a time; it remembers where you stopped, even days later. Sequential or branching. Works offline, no account, data stays on your device. Free.
 * [tingdo](https://web.tingdo.app): GTD task manager built around what's next instead of fake due dates. Tasks sorted by situation, reviewed weekly.
