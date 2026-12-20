@@ -93,6 +93,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 
 ### Business and Finance
 
+* [OnceBill](https://oncebill.xiaomidi.fun/): Offline-first contractor invoice and estimate PWA with exact integer-cent math, 50% deposit tracking, and clean browser PDF printing; no account required.
 * [Peanut Split](https://peanutsplit.com): Split group expenses with a link, no accounts. Works offline, installs to the home screen. Open source (AGPL).
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
