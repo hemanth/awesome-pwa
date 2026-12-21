@@ -289,6 +289,8 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Fare](https://mydigitallavender.com/Fare): Log meals with a built-in food lookup and see calories, protein and fiber for the day, even offline. No account.
 * [MeetAndPlay](https://app.meetandplay.mx): Installable web app to find padel, tennis and pickleball courts and players in Mexico, available in 60 locales.
 
+* [Sillage](https://t3hj.github.io/Sillage/): Personal fragrance collection and recommendation app — organise fragrances, track wearings and get suggestions by weather, occasion and activity, with offline support. Open source ([GitHub](https://github.com/t3hj/Sillage)).
+
 ### News and Information
 
 * [Brutalist Hacker News](https://brutalisthackernews.com): A Hacker News reader inspired by Brutalist Web design, Cyberpunk, retro computing, Y2K Aesthetics
