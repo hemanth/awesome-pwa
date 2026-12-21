@@ -214,6 +214,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Lunidex](https://lunidex.app): Open-source Pokémon workspace with an installable PWA, a Pokédex, TCG collection tracking, team building, battle tools, quizzes, and progress tracking.
 * [Math Riddles](https://mathriddles.netlify.app): Interesting Math Riddles.
 * [Memory Game PWA](https://pwa-memory-game.surge.sh/): Strengthen your memory.
+* [Minimal Sudoku](https://www.minimal-sudoku.com/): Free, ad-free classic 9x9 Sudoku PWA with offline play, eight pure-logic difficulty tiers, a daily shared puzzle, and a step-by-step Pathfinder strategy guide. No account required.
 * [MoodMovie](https://moodmovie-app.github.io/): Mood-based movie & TV show finder — pick how you feel and get personalized picks with legal streaming links.
 * [MovePlay](https://moveplay.gg): Webcam motion games — your body is the controller. 40+ free games (squat, slice, dodge) playable instantly in the browser; camera video is processed locally.
 * [Murlok.io](https://murlok.io/): World of Warcraft Shadowlands.
