@@ -432,6 +432,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Intro to (Progressive) Web Apps](https://dev.to/sudhakar3697/intro-to-progressive-web-apps-34oo)
 * [Progressive web apps have leapfrogged the native install model ... but challenges remain/](http://softwareas.com/progressive-web-apps-have-leapfrogged-the-native-install-model-but-challenges-remain/)
 * [What Progressive Web Apps Mean for the Web](http://developer.telerik.com/featured/what-progressive-web-apps-mean-for-the-web/)
+* [SPA vs PWA: what is the real difference?](https://vuetelemetry.com/articles/spa-vs-pwa)
 
 ### Case Studies and Real-World Apps
 
