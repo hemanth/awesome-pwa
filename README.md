@@ -311,6 +311,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [ShouldIO](https://shouldio.com/): AI-assisted everyday decisions from a photo, link or question, with reasons and possible alternatives. Freemium; decisions require internet.
 * [Pedalah](https://pedalah.com/): Free, no-login cycling route planner for Singapore, with loop and hill-climb rides, rain forecast, cyclist POIs and 34 curated routes with GPX downloads.
 * [Stopwatch Transit](https://transit.shivrajsinh.in): Bus, tram, train and ferry timetables across 120+ networks in 6 countries.
+* [Portolea](https://portolea.com/en/): Free guide to anchorages, harbours and marinas worldwide, with shelter by wind, services and clearance.
 ### Tools and Utilities
 
 - [OmniTool Hub](https://omnitool.worldsneed.com/) - 50+ privacy-first developer utilities (PDF, JSON, Crypto, JWT) running 100% client-side in browser memory. ([Source Code](https://github.com/Ravik0892/Tools))
