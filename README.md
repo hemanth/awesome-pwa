@@ -456,6 +456,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [How to build a PWA from scratch with HTML, CSS, and JavaScript](https://www.freecodecamp.org/news/build-a-pwa-from-scratch-with-html-css-and-javascript/)
 * [Installable Web Apps with the WebApp Manifest in Chrome for Android](https://developers.google.com/web/updates/2014/11/Support-for-installable-web-apps-with-webapp-manifest-in-chrome-38-for-Android)
 * [Integrating Progressive Web Apps deeply into Android](https://blog.chromium.org/2017/02/integrating-progressive-web-apps-deeply.html)
+* [IndexedDB explained: the browser database for offline PWAs](https://html5advent.com/guides/indexeddb): How onupgradeneeded works, why transactions auto-close, what indexes are for, and when to pick it over localStorage.
 * [Is Service Worker ready?](https://jakearchibald.github.io/isserviceworkerready/)
 * [OpenPWA](https://openpwa.net/): Sourced reference for PWA capabilities with per-feature browser support tables, country-weighted reach, and a CC BY 4.0 compat dataset (JSON API)
 * [PWA - E-Commerce - Compare List](https://docs.google.com/spreadsheets/d/1nx5jcHa6reIH20q20uDnZLQNjuK2ohk-HmQ09hy9NCE/edit#gid=0)
