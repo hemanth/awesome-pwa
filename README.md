@@ -98,7 +98,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
 * [Freelancer](https://m.freelancer.com/messages): Hire the best freelancers for any job, online.
 * [Intaj Invoice](https://intaj.shop/tools/invoice-generator/?ref=dir-awesomepwa-en): Free invoice and quote maker in the browser, no account. Installable, works offline after the first visit, exports PDF; your data stays on your device.
-* * [Invoice Otter](https://invoiceotter.com): Send estimates and invoices with AI, get paid instantly, track expenses.
+* [Invoice Otter](https://invoiceotter.com): Send estimates and invoices with AI, get paid instantly, track expenses.
 * [JustInvoice](https://justinvoice.netlify.app/app): An intuitive invoice manager that works completely in the browser and offline.
 * [Kinjar](https://app.kinjar.app/): Shared household budget for couples and families: envelopes as a % of income, one ledger for both partners, receipts and bank statements read by AI.
 * [MoneyTracker](https://moneytracker.cc/): Personal finances tracking web app.
