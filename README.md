@@ -108,7 +108,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Simple Currency Converter](https://currency-converter.now.sh): Currency Converter
 * [Skcript](https://www.skcript.com/): Ruby on Rails Consulting.
 * [SplittyPie](https://splittypie.com): Easy expense splitting.
-* [Taskade](https://www.taskade.com): Remote Team Workspace.
+* [Taskade](https://www.taskade.com): Web workspace for projects, AI agents and automations.
 * [Tender](https://app.tender.run/create-account): Personal finance app.
 * [TuxBank](https://tuxbank.app): Budget calendar, local first, optional e2ee sync.
 * [Vaulted](https://vaultedworth.com): Local-first net worth tracker PWA with no account, no bank sync, and no server.
