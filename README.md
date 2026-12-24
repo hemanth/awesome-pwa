@@ -72,6 +72,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Clipabay](https://clipabay.com/): Video, audio, music and photo editor that runs in the browser. No uploads, no sign-up, no watermark.
 * [Foldergram](https://github.com/foldergram/foldergram): Local-only photo and video gallery for folders, with an Instagram-inspired browsing pattern.
 * [guitar-tuner](https://aerotwist.com/blog/guitar-tuner/): Aerotwist Guitar Tuner
+* [isLiberty](https://isliberty.org): Rooms for watching YouTube, Twitch, VK Video and Rutube in sync with friends, with text and voice chat. No sign-up.
 * [Joybox](https://joybox.rosano.ca): A pinboard for audiovisual media.
 * [Lofimusic.app](https://lofimusic.app/): Online radio Radio
 * [Music Player PWA](https://akaspanion.github.io/music-app/): Music Player.
