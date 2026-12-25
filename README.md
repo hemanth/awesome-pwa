@@ -94,6 +94,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Business and Finance
 
 * [Peanut Split](https://peanutsplit.com): Split group expenses with a link, no accounts. Works offline, installs to the home screen. Open source (AGPL).
+* [Barabar](https://peteti-avinash.github.io/barabar/): Split group expenses offline, without an account or a server. Groups are shared as a link, QR code or file. Open source (MIT).
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
 * [Freelancer](https://m.freelancer.com/messages): Hire the best freelancers for any job, online.
