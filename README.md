@@ -179,6 +179,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Booksie](https://www.booksie.org/): An open catalog of free picture storybooks for children instantly available for reading.
 * [EPUB Player](https://epubplayer.com): A fully-featured audiobook player with Audible/Spotify-like UX, powered by local TTS models. Turn your EPUBs into audiobooks entirely in-browser.
 * [Shiori](https://shiori-v1.vercel.app): Open-source AI study companion — SRS flashcards, GPA predictor, Gemini AI study plans, AI quiz generator, habit tracker. Installable PWA, works offline. Google Classroom sync. [GitHub](https://github.com/kaorii-ako/Shiori-v1)
+* [Word Atlas](https://0xlei.tech/words/): Open-source visual English & IELTS vocabulary PWA with 7,298 custom scene illustrations, 14,596 UK/US voiced example sentences, word-family links, and local-first FSRS-6 spaced repetition. Zero signup, ad-free (MIT + CC BY 4.0). [GitHub](https://github.com/designfuchen/word-atlas)
 * [Kommit](https://kommit.rosano.ca): Create flashcards and learn them with spaced-repetition.
 * [Ordkort](https://ordkort.com): Flashcards with spaced repetition (FSRS) for 60 languages: ready word lists by topic, a dictionary, a grammar book and a translator that explains every word. No account, installable, works offline. [GitHub](https://github.com/silicq/ordkort)
 * [PracticeLoop](https://teal-semifreddo-cad4ad.netlify.app/): Slow down & loop YouTube videos for music practice with progressive speed training.
