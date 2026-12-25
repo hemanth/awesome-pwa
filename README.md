@@ -298,6 +298,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Shopping and Travel
 
 * [Atlassio](https://atlassio.co.uk): Offline-first Schengen 90/180-day visa calculator and 3D itinerary tracker.
+* [Canada One mini apps](https://canaone.ca/demo/): Nine small installable apps for newcomers to Canada (arrival checklist, health care, support programs, weather, events) in English and Russian; work offline after the first load. The demo uses sample data.
 * [Digikala](https://www.digikala.com/): Digikala Web App
 * [eSIM Compatibility Check](https://nxtlsim.github.io/esim-compatibility-check/): Free installable, offline-capable check of whether a phone, tablet, laptop or router supports eSIM, covering 407 manufacturer-verified models (by NXTL eSIM).
 * [Google Maps](https://www.google.com/maps/): Online maps.
