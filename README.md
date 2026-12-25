@@ -172,6 +172,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Online Notepad With Share](https://onlinenotepad101.org/): Online Notepad – Free Online Text Editor & Notes Sharing
 * [Share Text Online Live](https://share-text.org/): Share Text Online Live——Create, edit, and share text online with secure links and QR codes – No Login and registration required
 * [Xprite](https://xprite.cc/): Free, open-source pixel art and animation editor. Installable, works offline after initial caching, and supports .ase/.aseprite files and touch and stylus input.
+* [ABR Image Tools](https://imagetools.abdell.dev/): Image editor for screenshots and user manuals. Finds personal data and faces so you can hide them, and adds arrows, numbered steps and text. Runs in the browser. Free, no account.
 
 ### Education and Reading
 
