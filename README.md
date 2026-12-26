@@ -194,6 +194,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Whiteboard](https://whiteboard.marcopontili.com): Sketch with Excalidraw, add LaTeX math and Markdown notes, save a PDF. Works offline; boards stay in the browser.
 * [AshuTeacher](https://ashuteacher.vercel.app): Open-source AI voice blackboard, 195-country syllabus explorer, exam paper solver, and 3D spaced-repetition flashcards in 100+ languages. Installable PWA + Android TWA. [GitHub](https://github.com/sanzaya-p/ashuteacher)
 * [Stackapella](https://app.stackapella.com/): Learn to sing harmony one part at a time, then record each part over the others to stack a whole a cappella arrangement. Installable, open source. [GitHub](https://github.com/Stackapella/stackapella)
+* [TraceMe](https://nujgnoix.github.io/TraceMe/): Offline PWA alphabet & number tracing workbook for kids aged 3-7 — 26 uppercase, 26 lowercase letters and 0-9 digits with stroke-order demos, English audio and local progress. Open source (MIT). [GitHub](https://github.com/nujgnoix/TraceMe)
 
 ### Games and Entertainment
 
