@@ -284,6 +284,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Ampsu](https://ampsu.eu/): Free food and weight diary PWA with European barcode lookup, recipes, and adaptive calorie targets.
 * [One Minute Magic](https://oneminutemagic.app): One-minute habit tracker with photo proof — a 60-second timer, honest streaks that allow declared skip days, and a body log with trend lines. Free for up to three habits, no account, and every record stays on your device.
 * [MELEK Move](https://move.melek.salon): Step counter and explore game that rewards walking with MELEK tokens. Installable, early demo.
+* [MójTrening](https://sellthenews.github.io/mojtrening/): Free, offline-first workout tracker PWA with 3D animated demos of 38 exercises and muscle highlighting, an interactive 360° 3D muscle recovery map, custom plans, rest timer, and body measurements. No ads, Polish and English, open source ([AGPL-3.0](https://github.com/sellthenews/mojtrening)).
 * [Daily Reveal](https://dailyreveal.app) - AI-powered interactive digital Advent calendar and holiday countdown PWA. Built with Angular, Service Workers, and responsive multimedia doors.
 * [KJV](https://mydigitallavender.com/kjv): Read the King James Bible with the Berean Standard alongside, and memorize scripture with spaced review that works offline. No account.
 * [Fare](https://mydigitallavender.com/Fare): Log meals with a built-in food lookup and see calories, protein and fiber for the day, even offline. No account.
