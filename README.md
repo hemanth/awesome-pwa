@@ -233,6 +233,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Stillgrid](https://stillgrid.app): Sudoku with variants (X, jigsaw, killer) at 6×6–16×16, technique-graded difficulty, works offline.
 * [Trick or Take](https://trickortake.com/): Multiplayer Halloween candy heist PWA with live voice chat.
 * [Virus Wars](https://nenadalm.github.io/virus-wars/): Virus Wars game with local multiplayer (no single player).
+* [Watch Peak](https://www.watchpeak.app): Compare TV episode ratings in a season-by-season heatmap and save grids for offline viewing. Free and open source.
 * [Yahtzee](https://zpix1.github.io/yahtzee/): Dice generator.
 * [PickerSpin](https://pickerspin.co): Installable wheel spinner, dice roller and bingo caller — works offline, no signup, provably fair via the Web Crypto API.
 * [GameScore](https://gamescore.cards): Offline-first board game score tracker with 50+ game-specific templates and shareable Victory Cards.
