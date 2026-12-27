@@ -246,6 +246,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Play Color Guesser](https://playcolorguesser.com/): Pick the exact colour of a logo, flag, Pokémon or football crest from memory in 20 seconds, with a daily challenge and duels by link.
 * [OUTATIME 88](https://mutaafaziz.com/outatime/): Neon time-travel arcade racer where hitting 88 mph jumps the race to another era, with live races with friends by link and offline play after one visit.
 * [Together](https://together.game/): Question game for deeper conversations: everyone answers the same question in private, then all answers are revealed at once. Free, playable without an account.
+* [Loulabi Éveil](https://loulabi.stratimaagency.workers.dev): Calm vocabulary game for ages 0 to 3, played together with a parent, in French, English and Korean. Installable PWA that runs in the browser.
 
 ### Health and Lifestyle
 
