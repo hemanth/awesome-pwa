@@ -84,6 +84,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [SvenPanel](https://svenpanel.de/): The Shrine - The Message Is Feierei Alda.
 * [The Audio Stuff](https://theaudiostuff.com/): Installable hi-fi review site with free in-browser audio tools: tone generator, speaker and headphone test, ABX blind test, EQ simulator and headphone power calculator.
 * [VideoTrim.app](https://videotrim.app): Video trimmer app in the browser.
+* [Vizz.fm](https://vizz.fm/app/): Music visualizer that reacts to system audio, a file, a SoundCloud link, internet radio or your mic. Installable, no account needed.
 * [Wave-PD1](https://alexgibson.github.io/wavepad/): Synth toy.
 * [X Sound](https://korilakkuma.github.io/X-Sound/): Online keyboard synth.
 * [Youtube Music](https://music.youtube.com/): Music streaming via YouTube.
