@@ -260,6 +260,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [ClearLungs](https://clearlungs-app.vercel.app): Free private streak tracker for quitting smoking. Track recovery phases, milestones, and share progress.
 * [ContractionTrack](https://contractiontrack.com): Free, private contraction timer for labor. Flags the 5-1-1 pattern, works offline, no account, all data stays on your device, 8 languages.
 * [CuidaLocal](https://marcosmmjr2023.github.io/kit-organizacao-cuidados/cuidalocal-en/): Local-first, offline caregiver organizer in English with accessible simple and full modes, calendar export, and local reminders.
+* [DailyFate](https://dahdaw213.github.io/dailyfate-site/): Bilingual, local-first morning companion and mental strength PWA with 4 supportive voices, 2-minute atomic habits, 7-day guided journeys, and watercolor reflection cards. No account required; all conversations and notes stay on your device.
 * [Dog Safe Foods](https://dogsafefoods.com): Sharing food with your dog? Make sure it's safe first
 * [DoHabit](https://dohabit.app): Minimalist account-free habit tracker with a native mobile feel.
 * [Family Greenhouse](https://familygreenhouse.net): Shared plant care for a household, not a single owner — one plant list, claimable tasks, and time-boxed sitter links that need no account. Free for up to 3 people and 20 plants.
