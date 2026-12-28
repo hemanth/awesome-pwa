@@ -213,6 +213,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Life counter](https://nenadalm.github.io/life-counter/): Life counter app for 2 players. Supports game profiles, cout up/down.
 * [Lunidex](https://lunidex.app): Open-source Pokémon workspace with an installable PWA, a Pokédex, TCG collection tracking, team building, battle tools, quizzes, and progress tracking.
 * [Math Riddles](https://mathriddles.netlify.app): Interesting Math Riddles.
+* [Matum Games](https://matumlabs.com/play/): Klondike, Spider, FreeCell, Mahjong solitaire and Hearts in ten languages. Plays offline, no account and no ads.
 * [Memory Game PWA](https://pwa-memory-game.surge.sh/): Strengthen your memory.
 * [MoodMovie](https://moodmovie-app.github.io/): Mood-based movie & TV show finder — pick how you feel and get personalized picks with legal streaming links.
 * [MovePlay](https://moveplay.gg): Webcam motion games — your body is the controller. 40+ free games (squat, slice, dodge) playable instantly in the browser; camera video is processed locally.
