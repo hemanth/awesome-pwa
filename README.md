@@ -210,7 +210,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Farmhand](https://www.farmhand.life/): A resource management game that puts a farm in your hand
 * [Friends-Hunt](https://friends-hunt.zockability.de/app/): Real-world geo-game in the style of popular YouTube formats.
 * [Kenku](https://kenku.fun/): Offline-first D&D 5e character sheet app, in Russian.
-* [Keypad Era](https://xianliflc.github.io/java_port_games/): Unofficial browser ports of old Java (J2ME) phone games, with bug fixes and new content. Four games are playable, with on-screen keys.
+* [Keypad Era](https://xianliflc.github.io/java_port_games/): Unofficial browser ports of old Java (J2ME) phone games, with bug fixes and new content. Four games are playable, with on-screen keys. More languages are planned.
 * [Life counter](https://nenadalm.github.io/life-counter/): Life counter app for 2 players. Supports game profiles, cout up/down.
 * [Lunidex](https://lunidex.app): Open-source Pokémon workspace with an installable PWA, a Pokédex, TCG collection tracking, team building, battle tools, quizzes, and progress tracking.
 * [Math Riddles](https://mathriddles.netlify.app): Interesting Math Riddles.
