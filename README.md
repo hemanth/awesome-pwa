@@ -272,6 +272,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Progressive](https://schroedingberg.github.io/progressive/): Local-first hypertrophy training tracker, fully offline and event-sourced.
 * [Progressive Beer](https://deanhume.github.io/beer/): Progressive Beer
 * [Push or Pay](https://pushorpay.netlify.app): Free couples streak-tracking PWA. Protect your daily push-up streak or your partner collects a playful "Lazy Tax." No account beyond an invite link, works offline.
+* [QuietPace](https://pentlandlearning.com/quietpace/): Offline Pomodoro and focus timer with no ads and no account.
 * [Recipe Jar](https://recipejar.app): Local-first recipe keeper. Paste a link, get a clean ad-free card, save unlimited recipes offline. No account, open source.
 * [Rewire](https://rewire-psi.vercel.app): Free private streak tracker for building better habits. Track recovery phases, earn milestones, and share progress cards.
 * [TR8CE](https://tr8ce.app): Peptide reconstitution and dosing calculator with a live U-100 syringe overlay, vial tracker, and injection-site rotation map. Installable, works offline, and vial data stays in local storage on your device.
