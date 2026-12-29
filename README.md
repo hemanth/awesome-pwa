@@ -219,6 +219,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Murlok.io](https://murlok.io/): World of Warcraft Shadowlands.
 * [My Nine Games](https://myninegames.com/): Free maker for the "9 games that shaped me" trend — pick nine games, arrange them in a 3×3 grid, and export as square, 4:5 or story-size image. No login.
 * [Othello](https://othello-rust.web.app/): Play Othello against the computer.
+* [Paper Generals](https://papergenerals.com/): Free, open-source hand-drawn Chess, Chinese Chess (Xiangqi), and Japanese Shogi PWA with offline AI play, daily puzzles, and interactive lessons.
 * [Pip](https://playpip.io): Single-player Texas Hold'em against AI opponents. Play money, no account needed, no ads, installs and works offline. Open source under MIT.
 * [Play Park](https://harborplay.us): Free family games — trivia, word puzzles, memory match, and more. No account, no ads.
 * [Player order selector](https://nenadalm.github.io/player-order-selector/): Random player order selector.
