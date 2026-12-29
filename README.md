@@ -94,6 +94,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Business and Finance
 
 * [Peanut Split](https://peanutsplit.com): Split group expenses with a link, no accounts. Works offline, installs to the home screen. Open source (AGPL).
+* [Crypto Bubbles](https://cryptobubbles.org/): Live bubble chart and heat map of about 1,200 crypto coins, with watchlists and a portfolio kept in the browser. Installable, no account, no ads.
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
 * [Freelancer](https://m.freelancer.com/messages): Hire the best freelancers for any job, online.
