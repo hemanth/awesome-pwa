@@ -194,6 +194,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Whiteboard](https://whiteboard.marcopontili.com): Sketch with Excalidraw, add LaTeX math and Markdown notes, save a PDF. Works offline; boards stay in the browser.
 * [AshuTeacher](https://ashuteacher.vercel.app): Open-source AI voice blackboard, 195-country syllabus explorer, exam paper solver, and 3D spaced-repetition flashcards in 100+ languages. Installable PWA + Android TWA. [GitHub](https://github.com/sanzaya-p/ashuteacher)
 * [Stackapella](https://app.stackapella.com/): Learn to sing harmony one part at a time, then record each part over the others to stack a whole a cappella arrangement. Installable, open source. [GitHub](https://github.com/Stackapella/stackapella)
+* [Quiet Class](https://sivochka.com/bouncy/en/): Classroom noise meter for a TV or projector, where balls bounce as the room gets louder, plus a task timer. Microphone audio is processed on the device; installable, works offline after the first visit.
 
 ### Games and Entertainment
 
