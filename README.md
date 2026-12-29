@@ -209,6 +209,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Falling Nikochan](https://nikochan.utcode.net): Simple and cute rhythm game, where anyone can create and share charts.
 * [Farmhand](https://www.farmhand.life/): A resource management game that puts a farm in your hand
 * [Friends-Hunt](https://friends-hunt.zockability.de/app/): Real-world geo-game in the style of popular YouTube formats.
+* [Fruities](https://fruities.app/): Fruit merge game in the Suika style, with 20 levels and a two-player duel. Works offline after the first visit, no account and no ads, in English, Portuguese and Spanish.
 * [Kenku](https://kenku.fun/): Offline-first D&D 5e character sheet app, in Russian.
 * [Life counter](https://nenadalm.github.io/life-counter/): Life counter app for 2 players. Supports game profiles, cout up/down.
 * [Lunidex](https://lunidex.app): Open-source Pokémon workspace with an installable PWA, a Pokédex, TCG collection tracking, team building, battle tools, quizzes, and progress tracking.
