@@ -423,6 +423,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 - [OmniTool Hub](https://omnitool.worldsneed.com/) - 50+ privacy-first developer utilities (PDF, JSON, Crypto, JWT) running 100% client-side in browser memory. ([Source Code](https://github.com/Ravik0892/Tools))
 * [2brew](https://2brew.github.io/): PWA timer for coffee brewing
 * [A Box of Tools](https://abox.tools/): Free browser tools for images, video, audio, PDFs and text — 35 of them, each doing one job. Everything runs client-side, so no file is ever uploaded; every tool installs as its own PWA and works offline. Open source (MIT), 15 languages.
+* [ABR Viewer](https://imageviewer.abdell.dev/): Shows several images at once in a configurable mosaic, each with its own zoom, pan and rotation. Images are opened locally and not uploaded. Free, no account.
 * [AlarmDJ](https://alarmdj.com): Online alarm clock that plays MP3 files or YouTube videos.
 * [Anonynote](https://anonynote.org): Note-taking app.
 * [Anyfeat](https://anyfeat.com/): Free online tools for PDFs, images, video, audio, text and developer tasks. Everything runs client-side via WebAssembly and Web Workers, files are never uploaded, and it works offline once installed. Closed-source, free to use.
