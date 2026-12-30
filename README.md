@@ -334,6 +334,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 
 ### Health and Lifestyle
 
+* [ABR Liftlog](https://liftlog.abdell.dev/): Gym workout log for your phone with ready-made routines, a rest timer, a calendar and statistics. Works offline and can sync through your own Google Drive. Free, no account, in English and Spanish.
 * [Aerko_](https://aerko.app): Offline-first, brutalist fitness & nutrition PWA with local AI biomechanics (MediaPipe) and AES-256 encryption.
 * [Alergia España](https://alergia.ai): Today's pollen count by species, air quality and UV for 57 Spanish cities, from the official aerobiology networks. Free, no account, no ads, open data (CSV + API, CC BY 4.0).
 * [Archery Note](https://eita115115.github.io/archery-note/): Privacy-first archery practice notebook PWA — scoring, sight marks, equipment, and on-device AI form tracking. No account, no ads, works offline.
