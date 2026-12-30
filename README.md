@@ -174,6 +174,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Development and Design
 
 * [3D House Editor](https://3dhouseplanner.com/app2.php): Free 3D floor planner
+* [ABRjson](https://json.abdell.dev/en/): JSON editor for files of up to 100 MB, with text and graph views in sync, search by key, value or path, and JSON Schema validation. Files stay on the device. Free, no account.
 * [ampproject](https://www.ampproject.org): Web component framework.
 * [ArtboardLab](https://artboardlab.com): Free in-browser tools for designers — image compressor and Adobe Illustrator .ai viewer/converter (SVG, PNG, PDF); files are never uploaded.
 * [Bento-starter](https://bento-starter.firebaseapp.com): Open-Source Full-Stack solution for fast PWA development
