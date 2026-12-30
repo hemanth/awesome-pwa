@@ -113,6 +113,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Peanut Split](https://peanutsplit.com): Split group expenses with a link, no accounts. Works offline, installs to the home screen. Open source (AGPL).
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
+* [Geld Kompass Pro](https://geld-kompass.com/app/): Bilingual personal finance planner with budgeting, debt planning and savings tools; installable PWA with cached offline pages, free tools and optional paid features.
 * [Freelancer](https://m.freelancer.com/messages): Hire the best freelancers for any job, online.
 * [Invoice Otter](https://invoiceotter.com): Send estimates and invoices with AI, get paid instantly, track expenses.
 * [JustInvoice](https://justinvoice.netlify.app/app): An intuitive invoice manager that works completely in the browser and offline.
