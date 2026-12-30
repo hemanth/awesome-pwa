@@ -74,6 +74,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [guitar-tuner](https://aerotwist.com/blog/guitar-tuner/): Aerotwist Guitar Tuner
 * [Joybox](https://joybox.rosano.ca): A pinboard for audiovisual media.
 * [Lofimusic.app](https://lofimusic.app/): Online radio Radio
+* [Marly Studio](https://marly.studio/): Turns long videos and stream recordings into captioned vertical clips. Runs in the browser with server-side processing. 1 hour of video a week free without an account, with a watermark.
 * [Music Player PWA](https://akaspanion.github.io/music-app/): Music Player.
 * [OmniCam](https://www.omnicamapp.com/): Live streaming webcams around the world.
 * [Quran Reels](https://quran-reels-tau.vercel.app): Free browser-based Quran video maker — vertical 1080×1920 reels with 47 reciters, 8 in-video translation languages, 32 Islamic tools, no watermark, installable offline PWA.
