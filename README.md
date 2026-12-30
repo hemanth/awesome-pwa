@@ -143,6 +143,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Barabar](https://peteti-avinash.github.io/barabar/): Split group expenses offline, without an account or a server. Groups are shared as a link, QR code or file. Open source (MIT).
 * [StarGate](https://stargate.zone/app): Installable app for swapping Telegram Stars for crypto, and crypto between networks. The exact amount is shown before you pay. Custodial during a swap.
 * [Mileage Log Rebuilder](https://tanglement.ai/mileage-log-rebuilder/): Rebuild a mileage log for past trips from a Google Maps Timeline export, a calendar or a trip list; nothing is uploaded. Free for 15 trips, $19 once for no limit.
+* [Otter Ledger](https://otter-books-app.apps.grok.bot): Installable, offline-capable PWA that reconciles multi-chain USDC/USDT payments against freelancer invoices; ledger data is stored locally in IndexedDB and not uploaded to our servers, while on-chain sync and fiat rate lookups connect to third-party RPC and price APIs. Free (Demo Sandbox + 3 formal invoices); Pro Lifetime 5.99 USDC on Base.
 
 ### Communication and Social
 
