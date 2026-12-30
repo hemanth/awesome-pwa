@@ -60,6 +60,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [AppPouch](https://www.apppouch.com) - A multilingual PWA directory to discover, bookmark, and organize the best web apps and online tools, available in 9 languages and installable on any device.
 * [pwa.directory](https://pwa.directory)
 * [webapps.directory](https://webapps.directory)
+* [PWAStore](https://pwastore.io) - Directory of verified PWAs checked for installability, manifest quality, and CrUX performance.
 
 ## Apps
 
@@ -90,6 +91,22 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [72FM](https://72fm.com): Live radio player for 30,000+ stations from 200+ countries, built on the open Radio Browser directory. Installable, no account needed.
 * [SolveMyMedia](https://solvemymedia.com): 100% private, client-side video & audio processing suite (compress, convert, trim, transcribe) powered by WebAssembly.
 * [Open Guitar Chords](https://openguitarchords.com/tools): Browser-based guitar practice suite with a tuner, metronome, chord identifier, scale finder, and fretboard trainer.
+* [90s Situation Scapes](https://www.vagushq.com/apps/90s-situation-scapes): Private browser PWA running psychoacoustic soundscapes to ease sensory overload via native Web Audio.
+* [Frettle](https://frettle.gruvw.com): Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.
+* [Rebellions Club](https://www.rebellionsclub.com/): Installable metal and rock pub app for adults (18+) with official YouTube music videos from 2,100+ bands, band and genre pages, new releases, and an optional paid AI roadie chat.
+* [WaveTinker](https://wavetinker.com/): Browser audio studio with 39 tools (slowed + reverb, bass boost, 8D, trim, convert, BPM and key finder); exports MP3 or WAV, files are not uploaded. Installable.
+* [SociHUB](https://socihub.app/en/tools/editing-tools): Video trimmer, compressor, cropper and GIF/MP3 converters that run in the browser with WebCodecs. Files stay on the device, no sign-up, installable.
+* [Clipalio](https://clipalio.com/en/editor/): Free video editor and single-purpose video tools that run in the browser. Installable, no upload, no sign-up, no watermark.
+* [Plenka TV](https://plenka.tv/en/): Installable cross-platform media center PWA with a movies and series catalog, official trailers, free public-domain Open Movies, live TV channels with EPG, and Smart TV sync.
+* [PulsarKit](https://pulsarkit.com/audio/flac-to-mp3): Convert FLAC to MP3 at up to 320 kbps in the browser, keeping tags and album art; one of 200+ free file tools that process files on the device, no sign-up.
+* [Pultonaut](https://pultonaut.app/live/): TV-style player for about 5,000 open live TV channels and 25,000 radio stations from the iptv-org catalogue, with channel numbers, a TV guide and the keyboard as a remote. Installable, no account needed, 12 languages.
+* [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/): Free offline-capable 8-track WebAudio synthesizer, drum machine, and groovebox with zero login.
+* [TranscribeFile](https://transcribefile.com/): Free audio and video transcription with OpenAI's Whisper running on-device in the browser; exports TXT, Word, SRT and VTT, installable and works offline after the first model download.
+* [isLiberty](https://isliberty.org): Rooms for watching YouTube, Twitch, VK Video and Rutube in sync with friends, with text and voice chat. No sign-up.
+* [TranscribeLocal](https://transcribe.abdell.dev/): Transcribes audio and video in the browser with Whisper and exports subtitles. Files stay on the device, and it works offline once the model is downloaded. Free, no account.
+* [frameyeet](https://frameyeet.com/app/): Free video editor that turns long gameplay recordings and travel vlogs into vertical shorts. Video is processed on the device, with no upload, signup or watermark, and it works offline after the first visit.
+* [Vizz.fm](https://vizz.fm/app/): Music visualizer that reacts to system audio, a file, a SoundCloud link, internet radio or your mic. Installable, no account needed.
+* [Marly Studio](https://marly.studio/): Turns long videos and stream recordings into captioned vertical clips. Runs in the browser with server-side processing. 1 hour of video a week free without an account, with a watermark.
 
 ### Business and Finance
 
@@ -108,13 +125,24 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Simple Currency Converter](https://currency-converter.now.sh): Currency Converter
 * [Skcript](https://www.skcript.com/): Ruby on Rails Consulting.
 * [SplittyPie](https://splittypie.com): Easy expense splitting.
-* [Taskade](https://www.taskade.com): Remote Team Workspace.
+* [Taskade](https://www.taskade.com): Web workspace for projects, AI agents and automations.
 * [Tender](https://app.tender.run/create-account): Personal finance app.
 * [TuxBank](https://tuxbank.app): Budget calendar, local first, optional e2ee sync.
 * [Vaulted](https://vaultedworth.com): Local-first net worth tracker PWA with no account, no bank sync, and no server.
 * [WalletLens](https://walletlens.live) — Net worth tracker PWA — crypto, stocks, gold, fiat, cash. Installable, works offline, no account required.
 * [DeclaRenta](https://declarenta.com/): Turns reports from foreign brokers such as Interactive Brokers and Degiro into the figures for Spanish tax forms (Modelo 100, 720, 721), calculated in the browser with no account; installable and open source.
 * [Fluid](https://fluidwallet.dpdns.org): Open-source, non-custodial crypto wallet for 61 chains. Seed-phrase only, no KYC.
+* [BioWallet](https://biowallet.metaspace.bio/app/): Open-source (AGPL-3.0), non-custodial Ethereum wallet; the vault key is derived on-device from a face scan. Installable, no account, no analytics.
+* [Abacvia](https://abacvia.com): 31 free personal finance calculators with visible formulas, editable Excel/Sheets templates, and a local-first expense tracker; installable, works offline, no sign-up.
+* [TallyCrisp](https://tallycrisp.com): Offline-first multi-ledger bookkeeping PWA with IndexedDB storage, bank CSV import, live-formula Excel exports, and optional OAuth 2.1 MCP voice logging; installable, no sign-up required for 15-day trial.
+* [CofreAdmin Wallet](https://cofreadmin.gfin.app/): Gamified, self-custodial USDC wallet on Base with segregated vaults and zero-ETH gas fees.
+* [AuraInvoice](https://aurainvoice.com): Cloud invoicing, auto-stock inventory deduction, AI receipt OCR, time tracking, and real-time P&L reporting.
+* [OnceBill](https://oncebill.xiaomidi.fun/): Offline-first contractor invoice and estimate PWA with exact integer-cent math, 50% deposit tracking, and clean browser PDF printing; no account required.
+* [Intaj Invoice](https://intaj.shop/tools/invoice-generator/): Free invoice and quote maker in the browser, no account. Installable, works offline after the first visit, exports PDF; your data stays on your device.
+* [MASHINA](https://github.com/kosavan/mashina): Self-hosted car logbook for fuel and maintenance expenses. Save entries offline and sync them when you reconnect.
+* [Barabar](https://peteti-avinash.github.io/barabar/): Split group expenses offline, without an account or a server. Groups are shared as a link, QR code or file. Open source (MIT).
+* [StarGate](https://stargate.zone/app): Installable app for swapping Telegram Stars for crypto, and crypto between networks. The exact amount is shown before you pay. Custodial during a swap.
+* [Mileage Log Rebuilder](https://tanglement.ai/mileage-log-rebuilder/): Rebuild a mileage log for past trips from a Google Maps Timeline export, a calendar or a trip list; nothing is uploaded. Free for 15 trips, $19 once for no limit.
 
 ### Communication and Social
 
@@ -136,6 +164,12 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Tinder](https://tinder.com): Dating app.
 * [Twitter](https://twitter.com): Microblogging app.
 * [iRIS Voice](https://iris.neonnull.xyz): Voice-first AI companion that screens calls, reads news aloud, and runs tasks.
+* [flashbit](https://flashbit.mingstrader.workers.dev/): Bilingual forum for finding similar thoughts, with a private offline notebook.
+* [Portal Messenger](https://messenger.portal.ai): Answers your Telegram, WhatsApp, Messenger and Instagram chats from your own account in your voice; waits for you on money, times and promises.
+* [Lokha Connect](https://lokhaconnect.com/): Free messaging with group chats, stories, short videos and GIFs. Sign up with an email, no phone number needed.
+* [Lokha Hub](https://lokhahub.com/): Free social network built around topic hubs, goals and missions, news and community reviews.
+* [MoveChat](https://movechat.app/): Meet people travelling the same route and chat with them.
+* [Moot](https://moot.fyi/): Browse community discussions, follow people and read recently saved feeds offline.
 
 ### Development and Design
 
@@ -172,6 +206,15 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Online Notepad With Share](https://onlinenotepad101.org/): Online Notepad – Free Online Text Editor & Notes Sharing
 * [Share Text Online Live](https://share-text.org/): Share Text Online Live——Create, edit, and share text online with secure links and QR codes – No Login and registration required
 * [Xprite](https://xprite.cc/): Free, open-source pixel art and animation editor. Installable, works offline after initial caching, and supports .ase/.aseprite files and touch and stylus input.
+* [Data Swiss Army](https://quietstack-labs.github.io/data-swiss-army/): Convert CSV, JSON, SQL INSERT statements and Markdown tables in the browser. Installable and works offline; data never leaves the device. Open source (MIT).
+* [VSCode Web](https://vscode.dev): The VSCode you’re familiar with, right here in your browser.
+* [500Toolbox](https://www.500toolbox.com/): 500+ free tools that run entirely in your browser: PDF, image, converter, calculator and developer utilities.
+* [Blinkql](https://blinkql.karthik.nz): Query CSV, Excel, Parquet and SQLite files with SQL offline; files stay on the device.
+* [Planispan](https://planispan.github.io/planispan/): Measure PDF plans and export quantity takeoffs offline. Drawings stay on your device.
+* [DrawMini](https://drawmini.com/app/): Free drawing editor with the Paint 11 layout for people without Windows, no account and no AI, works offline after the first visit.
+* [ABR Image Tools](https://imagetools.abdell.dev/): Image editor for screenshots and user manuals. Finds personal data and faces so you can hide them, and adds arrows, numbered steps and text. Runs in the browser. Free, no account.
+* [Prism](https://thamaraiselvans2005.github.io/prism/): Compare translated checkout labels at different text sizes and check JSON translation files on your device.
+* [notifySphere Web Push Test](https://notifysphere.net/try): Send a real web push notification to your own browser, no account needed, to check permission, service worker and OS notification settings.
 
 ### Education and Reading
 
@@ -192,8 +235,33 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Room TBA](https://room-tba.uplb.tools): UPLB campus room finder with offline PGlite cache and installable PWA.
 * [Poetica tibi](https://poeticatibi.netlify.app/) : Portuguese poetry PWA with random poem discovery, word search, sharing, installable experience, and screen reader-friendly navigation.
 * [Whiteboard](https://whiteboard.marcopontili.com): Sketch with Excalidraw, add LaTeX math and Markdown notes, save a PDF. Works offline; boards stay in the browser.
-* [AshuTeacher](https://ashuteacher.vercel.app): Open-source AI voice blackboard, 195-country syllabus explorer, exam paper solver, and 3D spaced-repetition flashcards in 100+ languages. Installable PWA + Android TWA. [GitHub](https://github.com/sanzaya-p/ashuteacher)
+* [AshuTeacher](https://ashuteacher.vercel.app): AI voice blackboard, 195-country cascading syllabus academy, PDF/photo exam paper solver, 6-milestone Project, Thesis & Research Studio with live AI Viva Defense, and 3D flashcards in 100+ languages. Installable PWA + Android TWA. [GitHub](https://github.com/sanzaya-p/ashuteacher)
 * [Stackapella](https://app.stackapella.com/): Learn to sing harmony one part at a time, then record each part over the others to stack a whole a cappella arrangement. Installable, open source. [GitHub](https://github.com/Stackapella/stackapella)
+* [Spatial Continuum Oncology](https://lucacelebrano.me/spatial-continuum-oncology/): Interactive biophysical spatial oncology simulator and 3D reaction-diffusion PDE visualizer for tissue transport modeling. [GitHub](https://github.com/Lukecele/spatial-continuum-oncology)
+* [MedTerminal](https://cardio-thoracic-medterminal.vercel.app): Interactive 3D cardio-thoracic medical education platform featuring dynamic ECG simulation, Littmann real phonocardiograms, and active recall examination modules. [GitHub](https://github.com/Lukecele/cardio-thoracic-medterminal)
+* [EchoTalk](https://alisolphp.github.io/EchoTalk/): Offline shadowing practice for speaking a language: listen, repeat, record and compare. Installable, works offline, no login required.
+* [TwirlPick](https://twirlpick.com/): Installable random pickers for classrooms and groups: a spin wheel, a student picker that skips absent students, a group generator that avoids repeat pairs, Secret Santa with a private link per person, and giveaway draws anyone can recheck. Works offline, no signup, 10 languages.
+* [Ram Accessible Reader](https://ram-accessible-reader-ramsram902-4060.vercel.app/): Free accessible book library for visually impaired readers: 2,329+ books, exam papers and an AI study assistant.
+* [PencilPage](https://pencilpage.com/): Printable worksheet generators for handwriting, math with answer keys, word searches, mazes and bingo; prints or saves a PDF. Installable, no account.
+* [Codebusters Speed Guide](https://liybrary.github.io/codebusters-speedpractise/): Science Olympiad Codebusters practice with 3,000+ real tournament ciphers, timers and Morse/Baconian flashcards. Free, no ads, no account, works offline.
+* [Geography Bee Practice](https://liybrary.github.io/geography_bee/): Capitals, flags, US states, rivers and landmarks quizzes with a timed bee round. Free, no ads, no account, works offline.
+* [Sound Garden](https://liybrary.github.io/sound_garden/): Phonics games for early readers (blends, digraphs, vowel teams) with sounds read aloud. Free, no ads, no account, works offline.
+* [Parle French Sound Lookup](https://levindong2026.github.io/parle-french-pronunciation-data/sound-lookup/): Look up French sounds by spelling or IPA and compare example words offline after the first load.
+* [Kerno](https://readkerno.com/): Local-first offline EPUB, PDF, FB2, MOBI, and CBZ reader PWA with Pure OLED dark mode, 4-color highlights, 16-language word translation + FSRS review, Obsidian Markdown & Anki CSV export, and a free public-domain classics library. No account required.
+* [Unshut](https://unshut.org/app) - Ask questions out loud with no internet. First aid, safe water, survival manuals, street maps and all of English Wikipedia stored on the phone and searched by meaning in under a second. Free, no account, no ads. [GitHub](https://github.com/KyleClouthier/unshut)
+* [ArabSkyPedia](https://arabskypedia.com): Free Arabic astronomy reference with an interactive sky atlas, tonight's sky for any Arab city, Arabic star names and the lunar mansions. No account, installable, works offline.
+* [Narrata](https://kernel-hunter.github.io/narrata/): Open-source read-aloud app for PDFs, EPUBs and web pages that highlights each word as it is spoken. The voice runs in the browser and it works offline after a one-time download.
+* [PuzzleBindery](https://puzzlebindery.com/app): Make complete puzzle books: word searches, sudoku, crosswords, mazes and five more types, with answer keys, covers and print-ready PDFs. Installable, works offline, and your books stay on your device. Free exports carry a watermark.
+* [PageLock Reader](https://pagelock-reader.app): Put reading before screen time — read a set amount before other apps unlock. Locking the phone is optional. Parents can set a PIN and customize goals per child profile. Anyone can access the 200+ classics in the library without signing in.
+* [PaperAloud](https://paperaloud.xiaomidi.fun/): Offline-first academic PDF audio reader powered by local Kokoro-82M WebGPU/WASM neural TTS with two-column reordering and auditable citation skipping; no uploads or signup required.
+* [Word Atlas](https://0xlei.tech/words/): Open-source visual English & IELTS vocabulary PWA with 7,298 custom scene illustrations, 14,596 UK/US voiced example sentences, word-family links, and local-first FSRS-6 spaced repetition. Zero signup, ad-free (MIT + CC BY 4.0). [GitHub](https://github.com/designfuchen/word-atlas)
+* [ABReader](https://reader.abdell.dev/): Reader for EPUB, PDF and other ebook formats with highlights, notes, vocabulary review and text-to-speech. Books stay on the device. Free, no account.
+* [TraceMe](https://nujgnoix.github.io/TraceMe/): Offline PWA alphabet & number tracing workbook for kids aged 3-7 — 26 uppercase, 26 lowercase letters and 0-9 digits with stroke-order demos, English audio and local progress. Open source (MIT). [GitHub](https://github.com/nujgnoix/TraceMe)
+* [Zigrove](https://zigrove.com/): Practice Mandarin characters and pinyin with offline audio and spaced reviews. One lesson is available before a free account is required.
+* [KanaPanel](https://kanapanel.com/app): Japanese comic reader for people with low vision. AI reads your own PDF or images, and the reader writes the dialogue under each panel in large text. Needs a Google sign-in, 18+. Reading and one AI conversion are free, then your own Gemini key or a paid pack. [GitHub](https://github.com/elgansayer/KanaPanel)
+* [Worksheet Maker](https://omerfatihozdemir3866-cyber.github.io/adaptive-worksheets/): Printable worksheets for grades 1-4 that adapt to the child's mistakes. Checks pencil-marked sheets with the camera, on the device. No account, installable, works offline. [GitHub](https://github.com/omerfatihozdemir3866-cyber/adaptive-worksheets)
+* [Hanstella](https://words.iluming.tech): Free offline-first Mandarin Chinese vocabulary PWA covering all 11,000 HSK 3.0 (Levels 1–9) words with multi-facet FSRS flashcards, 22,000 graded sentences, Mandarin audio, interactive stroke drills, and 9 localized languages. No ads, no account required.
+* [Quiet Class](https://sivochka.com/bouncy/en/): Classroom noise meter for a TV or projector, where balls bounce as the room gets louder, plus a task timer. Microphone audio is processed on the device; installable, works offline after the first visit.
 
 ### Games and Entertainment
 
@@ -246,6 +314,23 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Play Color Guesser](https://playcolorguesser.com/): Pick the exact colour of a logo, flag, Pokémon or football crest from memory in 20 seconds, with a daily challenge and duels by link.
 * [OUTATIME 88](https://mutaafaziz.com/outatime/): Neon time-travel arcade racer where hitting 88 mph jumps the race to another era, with live races with friends by link and offline play after one visit.
 * [Together](https://together.game/): Question game for deeper conversations: everyone answers the same question in private, then all answers are revealed at once. Free, playable without an account.
+* [Oops! I'm Just Here to Fix the Wi-Fi](https://oopswifi.github.io/): Dating-show comedy visual novel told in AI-generated photos, with AI voices in Chinese; play in English, Simplified or Traditional Chinese. Free prologue and first episode with no account; the full game is a one-time US$1 purchase. Installable.
+* [Matchaty](https://matchaty.pages.dev/): Free Arabic football PWA with fixtures, live scores, standings, news and score predictions. No sign-up.
+* [Lemur Blocks](https://lemurblocks.heylogram.com/): Free pixel-art climbing game: a lemur climbs from the forest to the summit through 33 zones, mining blocks, crafting gear and flying between planets.
+* [Word Ladder Game](https://getwordladder.com/): Tactile daily Word Ladder and 79,648-word ENABLE2K Word Chain offline PWA with shortest-path BFS solver, zero ads, and printable classroom worksheets.
+* [Tenpai.gg](https://tenpai.gg/): Play riichi mahjong online in your browser or install it as a web app. Try a free daily discard puzzle drawn from a real match and solved by the game engine, with no account required.
+* [Seven Half Club](https://sevenhalf.club/): Free classic Spanish-deck Seven and a Half (7½) card game for adults (18+), with virtual chips only. Play offline against the AI or online with friends. Installable.
+* [Minimal Sudoku](https://www.minimal-sudoku.com/): Free, ad-free classic 9x9 Sudoku PWA with offline play, eight pure-logic difficulty tiers, a daily shared puzzle, and a step-by-step Pathfinder strategy guide. No account required.
+* [XSolitaire](https://xsolitaire.io/): Solitaire, card games against computer players and puzzles in 17 languages. Free, installable, works offline, no account needed.
+* [Poison Game](https://games.poisongames.workers.dev/en/): 43 free browser games, from puzzles, cards and arcade to a 3D shooter with online co-op, in six languages. Installable, and any game you have opened once also runs offline. No account; shows ads.
+* [Stratum Protocol](https://sgame.to/): Multiplayer business simulation with player-run companies, commodity trading and freight networks. Requires an internet connection and a free account.
+* [3650.fun](https://3650.fun/): 39+ ultra-lightweight (~35 KB) HTML5 casual games (puzzle, arcade, board, solitaire, 2-player) in 50 languages including 5 RTL scripts — installable PWA, works offline, no ads, no sign-up.
+* [Loulabi Éveil](https://loulabi.stratimaagency.workers.dev): Calm vocabulary game for ages 0 to 3, played together with a parent, in French, English and Korean. Installable PWA that runs in the browser.
+* [Watch Peak](https://www.watchpeak.app): Compare TV episode ratings in a season-by-season heatmap and save grids for offline viewing. Free and open source.
+* [PlayDailyNow](https://playdailynow.com/): Free installable daily browser puzzle, trivia, and cognitive benchmark games.
+* [Matum Games](https://matumlabs.com/play/): Klondike, Spider, FreeCell, Mahjong solitaire and Hearts in ten languages. Plays offline, no account and no ads.
+* [Paper Generals](https://papergenerals.com/): Free, open-source hand-drawn Chess, Chinese Chess (Xiangqi), and Japanese Shogi PWA with offline AI play, daily puzzles, and interactive lessons.
+* [Fruities](https://fruities.app/): Fruit merge game in the Suika style, with 20 levels and a two-player duel. Works offline after the first visit, no account and no ads, in English, Portuguese and Spanish.
 
 ### Health and Lifestyle
 
@@ -288,12 +373,31 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [KJV](https://mydigitallavender.com/kjv): Read the King James Bible with the Berean Standard alongside, and memorize scripture with spaced review that works offline. No account.
 * [Fare](https://mydigitallavender.com/Fare): Log meals with a built-in food lookup and see calories, protein and fiber for the day, even offline. No account.
 * [MeetAndPlay](https://app.meetandplay.mx): Installable web app to find padel, tennis and pickleball courts and players in Mexico, available in 60 locales.
+* [60-Second Task Unfreezer](https://www.vagushq.com/apps/60s-task-unfreezer): Free, offline-capable PWA that breaks down daunting tasks into gentle micro-steps for ADHD paralysis and autistic inertia.
+* [OrbHeaven](https://orbheaven.com/birth-chart): Free birth chart with the working shown: positions from a published astronomical engine, with the house system and exact UTC printed on the chart. No account needed. Installable.
+* [Alve](https://alve.co): Free guided breathing app with 15 techniques paced by moving geometric shapes and optional synthesized sound. No account, installable as a PWA.
+* [VeloWorkout](https://veloworkout.com/): Structured indoor cycling training plans, workout builder, ERG sessions on a Bluetooth smart trainer, and training analytics. Installable in the browser.
+* [Moje Rute](https://mojerute.app/app/): Free open-source PWA GPS route map & local GPX heatmap for cycling and hiking with 3D terrain cube & flyover, ClimbPro climb grading, offline support and optional Google Drive or self-hosted sync.
+* [Emotional Intelligence Developer](https://emotionalintelligencedeveloper-glitch.github.io/mcn/Finding-Yourself-Gender-Identity-Reflection-Tool.html): Free collection of 27 interconnected wellbeing and self-reflection tools covering emotional intelligence, personal growth, identity and everyday challenges. Accessible on desktop and mobile, with no paywalls.
+* [Wholesome Girlies](https://wholesomegirlies.xyz): Health app and community for Nigerian women through relationships, fertility, pregnancy and postpartum, with calculators, trackers, checklists and sourced guides. Installable, many tools work offline, and they need no payment or sign-up.
+* [Yoga](https://vibeagentmaking.com/yoga/): A new guided yoga class each time, 10 to 45 minutes, with animated poses, a spoken voice and quiet music. Free, no account, installable, and works offline once saved.
+* [Smooth Air](https://app.smoothair.app/?lang=en): Self-help for nervous flyers: cabin recordings explained by flight phase, breathing exercises and an SOS screen. No account, no ads, works offline.
+* [Panic Support](https://anotherpanicattack.web.app): Free open-source PWA for panic and anxiety support — panic mode, breathing and grounding exercises, CBT notes, nearby hospitals. No account needed, English and Bangla. [GitHub](https://github.com/hasan2733/panic-support-website)
+* [RELAE](https://lyrapower.github.io/bodymap/): Mark where it hurts on a 3D body, layer by layer from skin to bone, and get a one-page summary for a doctor's visit. No account; entries stay in the browser. Installable, works offline, open source (AGPL-3.0).
+* [MójTrening](https://sellthenews.github.io/mojtrening/): Free, offline-first workout tracker PWA with 3D animated demos of 38 exercises and muscle highlighting, an interactive 360° 3D muscle recovery map, custom plans, rest timer, and body measurements. No ads, Polish and English, open source ([AGPL-3.0](https://github.com/sellthenews/mojtrening)).
+* [Estrelu](https://estrelu.com/app): Calm, offline-first baby sleep, feeding, diaper & WHO growth tracker with dark night mode, 7 languages, and one-tap pediatrician summaries.
+* [Tempo](https://jenyademchenko35-web.github.io/tempo-workout/): Offline home workout tracker with one-tap round logging, a rest timer and weekly plans in seven languages. No account required.
+* [QuietPace](https://pentlandlearning.com/quietpace/): Offline Pomodoro and focus timer with no ads and no account.
+* [OpenStretch](https://www.cedricscheerlinck.com/openstretch/): Guided stretching with a 3D figure and a timer that moves on by itself. Pick the minutes and body areas. Free, open source, no account, works offline.
 
 ### News and Information
 
 * [Brutalist Hacker News](https://brutalisthackernews.com): A Hacker News reader inspired by Brutalist Web design, Cyberpunk, retro computing, Y2K Aesthetics
 * [ComputerBase](https://www.computerbase.de/): German IT news site.
 * [Qi Reader](https://www.qireader.com/): A modern web RSS reader.
+* [CurrentWeather](https://currentweather.org): Weather now, hourly and 10-day forecasts from MET Norway, and 1991–2020 climate averages for about 40,000 places. No account, installable.
+* [Sillage](https://t3hj.github.io/Sillage/): Personal fragrance collection and recommendation app — organise fragrances, track wearings and get suggestions by weather, occasion and activity, with offline support. Open source ([GitHub](https://github.com/t3hj/Sillage)).
+* [Noticias CapitalTorreon](https://noticias.capitaltorreon.com/): News and research papers explained in Spanish.
 
 ### Shopping and Travel
 
@@ -311,6 +415,9 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [ShouldIO](https://shouldio.com/): AI-assisted everyday decisions from a photo, link or question, with reasons and possible alternatives. Freemium; decisions require internet.
 * [Pedalah](https://pedalah.com/): Free, no-login cycling route planner for Singapore, with loop and hill-climb rides, rain forecast, cyclist POIs and 34 curated routes with GPX downloads.
 * [Stopwatch Transit](https://transit.shivrajsinh.in): Bus, tram, train and ferry timetables across 120+ networks in 6 countries.
+* [Dark Money](https://darkmoney.strangefawkes.com) - Cashback at 200+ stores and local businesses, with members earning 70% of commissions.
+* [Journeyfy](https://app.journeyfy.net/): Free group trip planner with a day-by-day map, bookings, shared expenses, polls and chat.
+* [TrainPicker](https://app.trainpicker.quobit.es): Alerts when a seat frees up on a sold-out Renfe or Ouigo train in Spain.
 ### Tools and Utilities
 
 - [OmniTool Hub](https://omnitool.worldsneed.com/) - 50+ privacy-first developer utilities (PDF, JSON, Crypto, JWT) running 100% client-side in browser memory. ([Source Code](https://github.com/Ravik0892/Tools))
@@ -399,6 +506,54 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [goodbye.bg](https://goodbye.bg/): Remove image backgrounds in the browser; the model runs on the device and keeps working offline. Free, no account, open source.
 * [Picproved](https://picproved.com/): Passport, visa and ID photos checked against each country's official rules. Face checks run on the device with MediaPipe, so photos are never uploaded. Works offline, 20 languages.
 * [FormatBay](https://formatbay.com): Private file tools that work offline: convert HEIC, compress images and video, edit and sign PDFs. Files are processed on the device.
+* [DocLoom](https://mojtabahasani.github.io/DocLoom/): Free, open-source (MIT) Markdown and bidirectional (LTR/RTL) document studio that compiles to single-file HTML, client-side DOCX, and PDF, with pure-JS legacy .xls, .xlsx, CSV, and FastReport parsers. Works offline, no account, files stay on your device. [GitHub](https://github.com/mojtabahasani/DocLoom)
+* [LocalFileKit](https://www.getlocalfilekit.com/): Free image, audio/video and PDF tools that run in the browser: compress, resize and convert images, extract audio or convert video to MP3/GIF, merge and split PDFs. Files are processed on the device and never uploaded; no sign-up. Installable web app. Closed-source, free to use, ad-supported.
+* [TryDocsy](https://trydocsy.com/): Installable set of PDF, image and file-conversion tools, plus photo and signature presets for Indian exam forms. Files are processed on the device and not uploaded; a tool works offline after it has been used once online. Closed-source, free to use.
+* [PdfWord](https://pdfwordtools.pages.dev): 61 free PDF tools that run 100% in your browser, no signup, no watermark.
+* [Binary Converter](https://binaryconverter.org): Fast, client side number system, BCD, ASCII, and base conversion utility suite.
+* [VeilPress](https://lukaslabs.top/veilpress/app): Offline forensic PDF redaction, self-hosted WASM OCR, Auto-PII scrubbing, zero-leak verification, and Bates Exhibit Packet studio that runs entirely in the browser with no uploads or sign-up. Freemium (free forever up to 5 pages, zero watermarks), closed-source.
+* [SafeOS Guardian](https://safeos.sh/): Turns an old phone, tablet or laptop into motion and sound alerts in the browser; installs as a PWA, and its motion and sound alerts work offline once a visit has saved it. Open source (MIT).
+* [Privacy Kit](https://privacykit.site/): Free browser tools for PDFs, photos, video, passport photos and QR codes. Files are processed client-side and never uploaded; installable, no account. Closed-source, free to use.
+* [Fogata](https://fogata.party/): Peer-to-peer file and text sharing in short-lived rooms, end-to-end encrypted over WebRTC, no account. Installable; the app shell is cached by its service worker, but a room needs a connection.
+* [Fileswich](https://fileswich.com/): 119 free PDF, image, document, audio and video tools that process files on your device; files are never uploaded. Needs an internet connection the first time each tool loads; once installed and cached, those tools work offline.
+* [BlindVault](https://blindvault.allisson.dev): Local-first, end-to-end encrypted vault for passwords, 2FA codes, passkeys and files. No account, no server, works offline, and devices sync peer to peer. [GitHub](https://github.com/allisson/blindvault)
+* [Pocket Tools](https://pockettools.in/apps/everyday/): 63 free tools for PDFs, photos, everyday maths and developers in two installable PWAs. Files are processed on the device and never uploaded, and it works offline. ([Source Code](https://github.com/infasmuhammed/Pocket-Tools))
+* [ThumbsPDF](https://thumbspdf.com/): Free PDF tools that run on the device: merge, compress, split, sign, redact, OCR, translate, and convert to and from Office formats. No account, no watermark, installable, in 14 languages.
+* [ThumbsPhoto](https://thumbsphoto.com/): Free photo tools that run on the device: remove background, compress, resize, convert, crop, upscale, and image to text. No account, no watermark, installable; the AI tools work offline once their model has downloaded.
+* [FlyTool](https://impatrick.blog/FlyTool/) - Web-based drone weather and flight planning tool featuring altitude-based wind forecasts, GNSS predictions, Kp index and airspace maps.
+* [useSignal](https://www.usesignal.dev/): Free browser tools for PDFs, images, screen and voice recording, and JSON. Most tools run on the device, so files aren't uploaded. Installable, no account needed.
+* [TinyBench.Tools](https://tinybench.tools/): 107 browser tools for PDFs, images, media, code, text and on-device AI (transcription, OCR, background removal). Files stay on your device unless you choose to send them, no account, most tools work offline after one visit; installable and self-hostable with Docker. Source-available (FSL-1.1-ALv2). ([Source Code](https://github.com/techeretic/TinyBench.Tools))
+* [TodayTally.com](https://todaytally.com/): Free everyday tools: public holidays, prayer times, world clock, gold and currency rates, and photo and PDF tools. No account needed, 10 languages.
+* [Piclabs](https://piclabs.app): Free browser tools for PDFs, images and text, each one doing a single job. No account needed, works on the phone and installs to the home screen.
+* [EvenThen](https://eventhen.app): For the task you keep putting off. It asks what makes starting hard and helps you pick one small first step, then runs a two-minute timer. Works offline with no account, and your history stays on the device. Closed-source, free to use.
+* [File Manager Toolkit](https://filemanagertoolkit.com/): Free installable PDF and file tools (PDF to Word, merge, split, OCR, batch rename, files to Excel) that run on-device; nothing is uploaded, no signup, English and Arabic.
+* [PaperTape](https://papertape.org/): Free 100%-client-side browser tools for PDFs, images, audio, video, and developer utilities with zero server uploads. Installable PWA with offline support.
+* [DocFix](https://docfix-studio.vercel.app): 100% local-only, offline-capable document studio PWA with self-hosted Tesseract.js WASM OCR, offline Word (`.docx`) & Excel (`.xlsx`) converters, auto-scan dewarp, checksum-verified PII redaction, and multi-page PDF tools — zero backend, zero uploads, supports PWA File Handling and Android Share Target. Open source (MIT), English and Turkish. ([Source Code](https://github.com/strangerforge/docfix))
+* [Toolvin](https://toolvin.com/): 844 free browser tools for PDF, images, video, audio, text, converters and calculators. Everything runs client-side, so files are never uploaded; installable as a PWA and works offline. Closed-source, free to use.
+* [Vemza](https://vemza.app): A fast Markdown note-taking PWA with local note caching, instant fuzzy search, flat categories, a built-in calendar, and one-click publishing to clean, SEO-ready web pages.
+* [OpenSCQ30 Web](https://shunichi19990314-oss.github.io/openscq30-web/): Configure your earbuds (EQ, ANC, tap controls, multipoint) entirely from the browser via Web Serial over Bluetooth RFCOMM. No install, no backend. ([Source Code](https://github.com/shunichi19990314-oss/openscq30-web))
+* [Taskmura](https://taskmura.com/): To-do list and habit tracker where finishing real tasks builds a medieval island village. Priority and difficulty on every task, subtasks, tags, daily rituals; gold and XP pay for buildings that produce resources. Plays as a guest with no email, installable, 5 languages. Free, no ads, no trackers.
+* [Sailplan](https://sailplan.net): Free worldwide sailing cruise and passage planner with offline nautical charts, client-side Rust/WASM weather routing, anchorage shelter scoring, GPX viewer, and 118 curated routes in 8 languages.
+* [Universal Media Downloader](https://umd.designoasisco.com/tools): 105 free browser tools for audio, video, image and PDF files — convert, edit and compress locally on the device, with no uploads and no account. Installable, and works offline after the first visit. Free, closed-source.
+* [PaneTool](https://panetool.com): Free, MIT open-source suite of 329 browser tools for PDFs, images, video, JSON and developer tasks, processed locally in the browser. Paste with ⌘V or drag and drop, installable as a PWA, with AirPane peer-to-peer file transfer between devices.
+* [Kintsugi](https://kintsugi.realsabbir.dev): Restore old photos on your own device. Repairs cracks, fixes faces, enlarges and adds colour. Works offline after the first download. Free, no account, open source. ([Source Code](https://github.com/sabbir-being/kintsugi))
+* [Swapshot](https://devx-rgb-cmd.github.io/swapshot/): Swaps emails, names, keys and numbers in a screenshot for stand-ins in a matching font. Open-source (MIT), no upload, works offline once used.
+* [Portolea](https://portolea.com/en/): Free guide to anchorages, harbours and marinas worldwide, with shelter by wind, services and clearance.
+* [PasteHub](https://www.defu5.top/): Installable clipboard for moving text or images between devices via QR code, link, or six-character code; no signup, transfers expire after 10 minutes, 12 languages.
+* [StormOrbit](https://stormorbit.runlocaltools.com/): Browser-local SWPPP and construction stormwater inspection report builder with BMP checklist, spill and training sections, photo logs and PDF export. Installable and works offline after the first visit; no account, files stay on the device. Free core with an optional Pro license.
+* [Cvil calculators](https://cvil.nl/calculators/): Free Eurocode calculators for wind, load combinations, beams and concrete sections with the Dutch National Annex; each result shows the clause, formula and numbers. Beta, installable, no account; calculations need a connection.
+* [file.tc](https://www.file.tc/): Send files, text and links between two browsers with a short code or QR, encrypted and peer-to-peer. No account needed for text and links.
+* [Lunira](https://lunira.app/map/): Light planner for photographers: sun, moon, Milky Way and the shadows of buildings, trees and mountains on a 2D and 3D map. Closed-source, freemium: sun and shadows for the current day are free, the rest is a one-time payment.
+* [RollDue](https://thamaraiselvans2005.github.io/RollDue/): Plan group photos around departure times and track who has each photo, even offline after setup. ([Source Code](https://github.com/ThamaraiselvanS2005/RollDue))
+* [Just QR](https://qr.open-waqf.org): Makes static QR codes that do not expire, for links, Wi-Fi, contacts and more. Works offline, no account, no ads.
+* [ABR Offline Converter](https://convert.abdell.dev/): Converts images, video, audio, documents, ebooks and fonts. Files are processed on the device and it works offline. Free, no account.
+* [OCR Web](https://ocr.abdell.dev/): Extracts text from images and PDFs of up to 100 pages in the browser, with doubtful lines highlighted for review. Files are not uploaded. Free, no account.
+* [Dropify](https://app.dropify.cloud): Alerts in seconds when an official artist or brand store drops or restocks. Every brand has a free store.
+* [OnceBins](https://oncebins.xiaomidi.fun/): Offline-first QR storage bin & small-business inventory PWA backed by IndexedDB, with camera QR scanning and printable Avery 5160 (30-up) / 4x6 thermal PDF label sheets. Works offline after first load with no account required; free up to 25 items and 3 bins, optional $39 one-time Pro unlock.
+* [Jom Niaga! Stall & Kira Baki Kit](https://cydiz.github.io/jomniaga-stall-kit/): Offline Malaysian Ringgit/Sen change-making (kira baki) trainer, RM100 shift profit & spoilage planner, and 8-stall reference for Jom Niaga! Pasar Malam Simulator. Works offline, open source (MIT).
+* [InstantPDF](https://www.instantpdf.net/): Free PDF and Office toolkit with no account or watermarks. Twelve core tools process files locally in your browser without uploading them; five Office conversions and one scanned-PDF OCR tool use isolated temporary server jobs that delete files when finished.
+* [LocalPDF Studio](https://pentlandlearning.com/localpdf/): Offline-first PDF tools that merge, split, compress, rotate and sign files in the browser, with no upload.
+* [ConvertEasy PDF Editor](https://pdf-editor.converteasy.online/): 21 free PDF tools with no account. 18 of them run in the browser and work offline once installed, so files stay on the device. The other 3 use a server.
 
 ### Miscellaneous
 
@@ -432,6 +587,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Intro to (Progressive) Web Apps](https://dev.to/sudhakar3697/intro-to-progressive-web-apps-34oo)
 * [Progressive web apps have leapfrogged the native install model ... but challenges remain/](http://softwareas.com/progressive-web-apps-have-leapfrogged-the-native-install-model-but-challenges-remain/)
 * [What Progressive Web Apps Mean for the Web](http://developer.telerik.com/featured/what-progressive-web-apps-mean-for-the-web/)
+* [SPA vs PWA: what is the real difference?](https://vuetelemetry.com/articles/spa-vs-pwa)
 
 ### Case Studies and Real-World Apps
 
@@ -465,6 +621,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [The Building Blocks Of Progressive Web Apps](https://www.smashingmagazine.com/2016/09/the-building-blocks-of-progressive-web-apps/)
 * [Web push on iPhone and iPad](https://signops.dev/blog/web-push-ios/): What iOS 16.4+ needs for web push: a Home Screen web app, a standalone manifest and a prompt from a tap.
 * [You’re Missing the Point of Server-Side Rendered JavaScript Apps](http://tomdale.net/2015/02/youre-missing-the-point-of-server-side-rendered-javascript-apps/)
+* [IndexedDB explained: the browser database for offline PWAs](https://html5advent.com/guides/indexeddb): How onupgradeneeded works, why transactions auto-close, what indexes are for, and when to pick it over localStorage.
 
 ## Videos
 
@@ -557,6 +714,9 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [`Olivez Favicon & PWA Icon Generator`](https://olivez.in/tool/favicon-asset-pack-generator) : Hosted tool that generates favicon.ico, PNG favicons, Apple touch icons, regular and maskable PWA icons, a web manifest, HTML links, and a downloadable asset pack locally.
 * [`PWA Asset Generator`](https://github.com/elegantapp/pwa-asset-generator): Automates PWA asset generation and image declaration. Automatically generates icon and splash screen images, favicons and mstile images.
 * [`PWAify`](https://github.com/vladikoff/PWAify): CLI tool to convert your PWA into a cross-platform desktop app.
+* [`assetlinks.json Generator`](https://freehtmltoapk.com/tools/assetlinks-json-generator): Free, no-signup web tool that writes the Digital Asset Links file a Trusted Web Activity needs to open a PWA on Android without the browser bar, and normalises SHA-256 certificate fingerprints. Runs in the browser.
+* [`CodeShack Web Manifest Generator`](https://codeshack.io/web-manifest-generator/): Builds a manifest.json from a form (name, colors, display, orientation, start URL, scope) and resizes one logo into the 192 and 512 px icons, downloaded together as a ZIP.
+* [`Dev Toolset Favicon Generator`](https://thedevtoolset.com/tools/favicon-generator/): Turns an image, SVG, text or emoji into favicon.ico, a dark-mode SVG favicon, apple-touch-icon, 192/512 manifest icons and a maskable icon, in the browser for free.
 
 ### Service Worker Libraries
 
@@ -582,6 +742,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 
 * [`PageGuard`](https://pageguard.org): Free website health scanner that audits performance, accessibility (WCAG 2.1), SEO, and best practices — ideal for verifying PWA quality before launch.
 * [`PWA Manifest Auditor`](https://github.com/edilec/pwa-manifest-auditor): Offline Node.js CLI that checks a local web app manifest against an exported site inventory; missing evidence stays incomplete, and it does not run a browser or service worker.
+* [`Web manifest icon purpose token review`](https://kit.chcbz.net/tools/web-manifest-icon-purpose-token-review/): Paste one manifest icon object to preview the recognized purpose tokens and distinguish a defaulted value from an ignored icon, locally in the browser.
 
 ### Miscellaneous Utilities
 
@@ -593,6 +754,8 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [`pure-web`](https://www.npmjs.com/package/pure-web): Web component for enhancing PWA capabilities — install prompts, offline indicators, and update notifications.
 * [`PWA Stack Checker`](https://pwastack.com/check): Free PWA checker for any URL, an alternative to the Lighthouse PWA audit removed in v12. Tests install, iPhone Home Screen, web push (including iPhone), offline support and app store readiness. No sign-up.
 * [`searchVIU Service Worker Test`](https://www.searchviu.com/en/service-worker-test/): Free test that finds a site's service worker registration, reads scope, caching and offline page, and shows what a crawler gets on the first visit without a service worker.
+* [`strata-storage`](https://github.com/aoneahsan/strata-storage): One get/set/remove/query/subscribe API over localStorage, sessionStorage, IndexedDB, cookies and the Cache API, with TTL, encryption and cross-tab sync as options, and native storage on iOS and Android through Capacitor.
+* [`PWA Guide`](https://github.com/wlkr-si/pwa): An install button that opens the browser’s native prompt when available, with illustrated steps, selectable menu layouts and optional playback on iOS and other browsers.
 
 ## Kits
 
