@@ -459,6 +459,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [QR Code Crafter](https://qrcodecrafter.com/): Privacy-conscious QR generator with an offline mode for URL, text, Wi-Fi, email, phone, and SMS codes plus SVG and PNG export after the first visit.
 * [QR Code Generator](https://qr-code-generator.now.sh): Create custom QR Codes.
 * [QR Code Scanner](https://qrcodescan.in/): Scan a QR code.
+* [QR Studio](https://qr.abdell.dev/en/): Makes QR codes with your logo and colours, tests that each one scans, and reads codes showing where the link goes before you open it. Works offline. Free, no account.
 * [RealtimeClipboard](https://realtimeclipboard.com/): End-to-end encrypted clipboard sync between devices — type the same short key on each, no account. Files go peer-to-peer over WebRTC. Open-source (MIT)
 * [RedactPal](https://redactpal.com): Redact screenshots, PDFs and text offline; detects emails, card numbers and API keys and covers them with solid boxes.
 * [Remember](https://paulhoughton.github.io/remember/): Location-based reminders.
