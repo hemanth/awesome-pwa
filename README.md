@@ -262,6 +262,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Worksheet Maker](https://omerfatihozdemir3866-cyber.github.io/adaptive-worksheets/): Printable worksheets for grades 1-4 that adapt to the child's mistakes. Checks pencil-marked sheets with the camera, on the device. No account, installable, works offline. [GitHub](https://github.com/omerfatihozdemir3866-cyber/adaptive-worksheets)
 * [Hanstella](https://words.iluming.tech): Free offline-first Mandarin Chinese vocabulary PWA covering all 11,000 HSK 3.0 (Levels 1–9) words with multi-facet FSRS flashcards, 22,000 graded sentences, Mandarin audio, interactive stroke drills, and 9 localized languages. No ads, no account required.
 * [Quiet Class](https://sivochka.com/bouncy/en/): Classroom noise meter for a TV or projector, where balls bounce as the room gets louder, plus a task timer. Microphone audio is processed on the device; installable, works offline after the first visit.
+* [Yearbound](https://app.yearbound.org): Homeschool planner and records app: plan the year, log each day and keep attendance. Free for one child with an email sign-in; transcripts, report cards and more children are on paid plans. [Website](https://yearbound.org)
 
 ### Games and Entertainment
 
