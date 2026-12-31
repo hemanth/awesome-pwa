@@ -389,6 +389,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Tempo](https://jenyademchenko35-web.github.io/tempo-workout/): Offline home workout tracker with one-tap round logging, a rest timer and weekly plans in seven languages. No account required.
 * [QuietPace](https://pentlandlearning.com/quietpace/): Offline Pomodoro and focus timer with no ads and no account.
 * [OpenStretch](https://www.cedricscheerlinck.com/openstretch/): Guided stretching with a 3D figure and a timer that moves on by itself. Pick the minutes and body areas. Free, open source, no account, works offline.
+* [Pulse](https://changelinglabs.com/pulse/): Free, local-first strength and movement log that works offline: a ten-minute daily session, a one-tap food check-in and a recovery check-in. No account, no subscription, no tracking; your data stays on your device and exports as JSON, CSV or Markdown. Open source (MIT).
 
 ### News and Information
 
