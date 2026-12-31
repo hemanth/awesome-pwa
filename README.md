@@ -170,6 +170,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Lokha Hub](https://lokhahub.com/): Free social network built around topic hubs, goals and missions, news and community reviews.
 * [MoveChat](https://movechat.app/): Meet people travelling the same route and chat with them.
 * [Moot](https://moot.fyi/): Browse community discussions, follow people and read recently saved feeds offline.
+* [About Time](https://changelinglabs.com/about-time/): A quiet family app for sharing how much social battery is left — everyone taps Empty to Full, and one button says "I'm ready to go" with a Web Push nudge to the others. No accounts, one six-character code; installable PWA with light and dark themes. Open source (MIT).
 
 ### Development and Design
 
