@@ -143,6 +143,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Barabar](https://peteti-avinash.github.io/barabar/): Split group expenses offline, without an account or a server. Groups are shared as a link, QR code or file. Open source (MIT).
 * [StarGate](https://stargate.zone/app): Installable app for swapping Telegram Stars for crypto, and crypto between networks. The exact amount is shown before you pay. Custodial during a swap.
 * [Mileage Log Rebuilder](https://tanglement.ai/mileage-log-rebuilder/): Rebuild a mileage log for past trips from a Google Maps Timeline export, a calendar or a trip list; nothing is uploaded. Free for 15 trips, $19 once for no limit.
+* [Linnex](https://linnex.io/): Search team documents, recall project decisions and track tasks in a shared workspace.
 
 ### Communication and Social
 
