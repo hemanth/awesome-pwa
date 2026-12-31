@@ -331,6 +331,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Matum Games](https://matumlabs.com/play/): Klondike, Spider, FreeCell, Mahjong solitaire and Hearts in ten languages. Plays offline, no account and no ads.
 * [Paper Generals](https://papergenerals.com/): Free, open-source hand-drawn Chess, Chinese Chess (Xiangqi), and Japanese Shogi PWA with offline AI play, daily puzzles, and interactive lessons.
 * [Fruities](https://fruities.app/): Fruit merge game in the Suika style, with 20 levels and a two-player duel. Works offline after the first visit, no account and no ads, in English, Portuguese and Spanish.
+* [Done](https://changelinglabs.com/done/): Turn tracker for board game night. Players join a room with a six-character code and tap "I'm done" when their turn ends; the last tap plays a chime on every phone and starts the next round. Installable PWA, no accounts. Open source (MIT).
 
 ### Health and Lifestyle
 
