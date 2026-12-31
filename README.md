@@ -74,6 +74,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Foldergram](https://github.com/foldergram/foldergram): Local-only photo and video gallery for folders, with an Instagram-inspired browsing pattern.
 * [guitar-tuner](https://aerotwist.com/blog/guitar-tuner/): Aerotwist Guitar Tuner
 * [Joybox](https://joybox.rosano.ca): A pinboard for audiovisual media.
+* [Look Ma No Cloud](https://lookmanocloud.com): Peer-to-peer 4K/8K video transfer and live cut review via WebRTC with direct-to-disk streaming, end-to-end encryption, and FCP/Resolve/Premiere marker export. Both browsers stay open during transfer; 7-day free trial, then $29/mo flat with free guest seats.
 * [Lofimusic.app](https://lofimusic.app/): Online radio Radio
 * [Music Player PWA](https://akaspanion.github.io/music-app/): Music Player.
 * [OmniCam](https://www.omnicamapp.com/): Live streaming webcams around the world.
