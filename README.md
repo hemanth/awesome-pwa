@@ -262,6 +262,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Worksheet Maker](https://omerfatihozdemir3866-cyber.github.io/adaptive-worksheets/): Printable worksheets for grades 1-4 that adapt to the child's mistakes. Checks pencil-marked sheets with the camera, on the device. No account, installable, works offline. [GitHub](https://github.com/omerfatihozdemir3866-cyber/adaptive-worksheets)
 * [Hanstella](https://words.iluming.tech): Free offline-first Mandarin Chinese vocabulary PWA covering all 11,000 HSK 3.0 (Levels 1–9) words with multi-facet FSRS flashcards, 22,000 graded sentences, Mandarin audio, interactive stroke drills, and 9 localized languages. No ads, no account required.
 * [Quiet Class](https://sivochka.com/bouncy/en/): Classroom noise meter for a TV or projector, where balls bounce as the room gets louder, plus a task timer. Microphone audio is processed on the device; installable, works offline after the first visit.
+* [Bible Tracker](https://changelinglabs.com/bible-tracker/): Free, no-account read-through-the-Bible progress tracker with a chapter grid for all 66 books, streaks, a finish-by-date plan, notes and 74 Bible.com translations. Progress stays in your browser, works offline and exports as JSON. Open source (MIT).
 
 ### Games and Entertainment
 
