@@ -111,6 +111,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 ### Business and Finance
 
 * [Peanut Split](https://peanutsplit.com): Split group expenses with a link, no accounts. Works offline, installs to the home screen. Open source (AGPL).
+* [ExhibitDay](https://www.exhibitday.com): Trade show planning, project management, and event team collaboration for exhibitors. Connects to AI assistants such as Claude, ChatGPT, Microsoft Copilot, Grok, and Gemini. Free plan for up to 5 users.
 * [FarmOS](https://farmos.app/): Farm record keeping
 * [FinCalc](https://fincalc.cc): Offline-first financial calculator suite for loans, compound interest, NPV/IRR, and bonds; no ads, no tracking, no sign-up.
 * [Freelancer](https://m.freelancer.com/messages): Hire the best freelancers for any job, online.
