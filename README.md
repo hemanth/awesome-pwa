@@ -331,6 +331,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Matum Games](https://matumlabs.com/play/): Klondike, Spider, FreeCell, Mahjong solitaire and Hearts in ten languages. Plays offline, no account and no ads.
 * [Paper Generals](https://papergenerals.com/): Free, open-source hand-drawn Chess, Chinese Chess (Xiangqi), and Japanese Shogi PWA with offline AI play, daily puzzles, and interactive lessons.
 * [Fruities](https://fruities.app/): Fruit merge game in the Suika style, with 20 levels and a two-player duel. Works offline after the first visit, no account and no ads, in English, Portuguese and Spanish.
+* [TV Battle Map](https://jarbaslabs.dev/battle-map/): Free battle map with fog of war for in-person tabletop RPGs: the GM paints fog on the laptop and the players see a clean view on a TV. Grid, tokens and initiative tracker. No account, works offline, maps stay on your computer. Open source under MIT.
 
 ### Health and Lifestyle
 
