@@ -406,6 +406,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [eSIM Compatibility Check](https://nxtlsim.github.io/esim-compatibility-check/): Free installable, offline-capable check of whether a phone, tablet, laptop or router supports eSIM, covering 407 manufacturer-verified models (by NXTL eSIM).
 * [Google Maps](https://www.google.com/maps/): Online maps.
 * [Housing Go](http://www.housing.com): Real estate in India.
+ * [NuboTrip](https://nubotrip.com/): Offline-first travel utility PWA with bilateral visa and arrival card checklists, roaming vs 5G eSIM calculator, bilingual driver taxi cards, currency/tax-free splitter, and flight delay claim checker.
 * [Rolling Style](https://rollingstyle.org/): Second-hand fashion marketplace for Israel (Hebrew). Free listings, no commission; buyers contact sellers directly on WhatsApp.
 * [StoryRoute](https://storyroute.netlify.app): AI-powered GPS audio tour guide that generates real-time spoken narratives about places around you.
 * [trivago](https://www.trivago.com/): Hotel prices.
