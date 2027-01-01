@@ -215,6 +215,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [ABR Image Tools](https://imagetools.abdell.dev/): Image editor for screenshots and user manuals. Finds personal data and faces so you can hide them, and adds arrows, numbered steps and text. Runs in the browser. Free, no account.
 * [Prism](https://thamaraiselvans2005.github.io/prism/): Compare translated checkout labels at different text sizes and check JSON translation files on your device.
 * [notifySphere Web Push Test](https://notifysphere.net/try): Send a real web push notification to your own browser, no account needed, to check permission, service worker and OS notification settings.
+* [WOBverse](https://wobverse.com): Free installable browser photo editor and animator with no account required; processing runs on-device, supporting styles, cutout, retouch, and GIF/WebM/MP4/APNG export.
 
 ### Education and Reading
 
