@@ -554,6 +554,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [InstantPDF](https://www.instantpdf.net/): Free PDF and Office toolkit with no account or watermarks. Twelve core tools process files locally in your browser without uploading them; five Office conversions and one scanned-PDF OCR tool use isolated temporary server jobs that delete files when finished.
 * [LocalPDF Studio](https://pentlandlearning.com/localpdf/): Offline-first PDF tools that merge, split, compress, rotate and sign files in the browser, with no upload.
 * [ConvertEasy PDF Editor](https://pdf-editor.converteasy.online/): 21 free PDF tools with no account. 18 of them run in the browser and work offline once installed, so files stay on the device. The other 3 use a server.
+* [ToolkitSmith](https://toolkitsmith.com/): 227 free browser tools for PDFs, images, text, code, conversions and calculators. No signup, no uploads — files are processed on the device and the tools work offline once loaded. Closed-source, free to use.
 
 ### Miscellaneous
 
