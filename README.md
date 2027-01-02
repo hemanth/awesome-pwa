@@ -389,6 +389,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Tempo](https://jenyademchenko35-web.github.io/tempo-workout/): Offline home workout tracker with one-tap round logging, a rest timer and weekly plans in seven languages. No account required.
 * [QuietPace](https://pentlandlearning.com/quietpace/): Offline Pomodoro and focus timer with no ads and no account.
 * [OpenStretch](https://www.cedricscheerlinck.com/openstretch/): Guided stretching with a 3D figure and a timer that moves on by itself. Pick the minutes and body areas. Free, open source, no account, works offline.
+* [Tour du Pain](https://tourdupain.app/?ref=awesome-pwa): Indoor cycling game for Bluetooth smart trainers in Chrome or Edge, with group rides, voice chat and ERG workouts. Free through 2027, everything included. It runs on donations.
 
 ### News and Information
 
