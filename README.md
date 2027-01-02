@@ -61,6 +61,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [pwa.directory](https://pwa.directory)
 * [webapps.directory](https://webapps.directory)
 * [PWAStore](https://pwastore.io) - Directory of verified PWAs checked for installability, manifest quality, and CrUX performance.
+* [pwa.live](https://www.pwa.live/directory/) - Directory of installable web apps, each checked by a person. Free to list, no account needed first.
 
 ## Apps
 
