@@ -331,6 +331,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [Matum Games](https://matumlabs.com/play/): Klondike, Spider, FreeCell, Mahjong solitaire and Hearts in ten languages. Plays offline, no account and no ads.
 * [Paper Generals](https://papergenerals.com/): Free, open-source hand-drawn Chess, Chinese Chess (Xiangqi), and Japanese Shogi PWA with offline AI play, daily puzzles, and interactive lessons.
 * [Fruities](https://fruities.app/): Fruit merge game in the Suika style, with 20 levels and a two-player duel. Works offline after the first visit, no account and no ads, in English, Portuguese and Spanish.
+* [Bear Wars](https://bearwars.org/): Turn-based artillery with teams of bears, in the spirit of Worms. Play the computer, a friend on the same device, or 1 on 1 online by link. Installable, the first two modes also work offline. No account, in English, Russian, Spanish and Chinese.
 
 ### Health and Lifestyle
 
