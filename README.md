@@ -439,6 +439,7 @@ _Source:_ [Google Developers - Progressive Web Apps](https://developers.google.c
 * [GPA Calculator](https://gpacalculator.memorymaps.io/): Generate animated artwork from your unique GPA inputs.
 * [GPA Calculator](https://gpacalculator.io): Calculate your college GPA.
 * [gottrix](https://gottrix.app): Free browser-based PDF, image, audio and video tools — 500+ converters, all client-side via WebAssembly, works offline after the first visit, no uploads. Closed-source, free to use, 25+ languages.
+* [Home Drive](https://github.com/PrateekShh99/home-drive): Fast, minimal self-hosted file browser and media hub built with Rust and React (~1.5 MB RAM idle), featuring 4K video streaming with subtitles, ebook/comic bookshelves, folder blueprints, and rclone cloud mounts. Installable on iOS and Android. Open source (MIT).
 * [IcyZip](https://icyzip.com/): Pair two online browsers by QR or link to move end-to-end encrypted live text and one file up to 25 MiB, without an account or app.
 * [MConverter](https://mconverter.eu): Online file converter.
 * [md2pdf](https://md2pdf.marcopontili.com): Write Markdown, save a PDF. GitHub-flavored Markdown, syntax highlighting and Mermaid. Works offline; nothing is uploaded.
